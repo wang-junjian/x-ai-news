@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日要闻 · 2026.11.26 · 分类卡片</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#15181f; --sub:#5a626f; --line:#e7eaf0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+    padding:34px 20px 64px;
+  }
+  .wrap{max-width:1160px;margin:0 auto}
+  header{margin-bottom:14px;border-bottom:2px solid var(--ink);padding-bottom:18px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:3px;color:#8b93a1;text-transform:uppercase}
+  h1{font-size:32px;font-weight:900;margin:8px 0 6px;letter-spacing:-1px;line-height:1.1}
+  .date{font-size:14.5px;color:var(--sub);font-weight:500}
+  .date b{color:var(--ink)}
+  .phil{margin-top:12px;font-size:13px;color:var(--sub);line-height:1.55}
+  .phil b{color:#d64545}
+
+  .cat{margin-top:38px}
+  .cat-head{display:flex;align-items:baseline;gap:12px;padding-left:13px;border-left:6px solid var(--c)}
+  .cat-title{font-size:23px;font-weight:900;letter-spacing:-.4px;color:var(--c)}
+  .cat-count{font-size:12px;font-weight:800;letter-spacing:1px;color:#fff;background:var(--c);
+             padding:3px 10px;border-radius:20px}
+  .cat-sub{font-size:12.5px;color:#9aa1ad;font-weight:600;margin-left:auto;align-self:center}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:16px}
+
+  .card{
+    display:flex;flex-direction:column;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);
+    border-radius:14px;padding:16px 18px 16px;box-shadow:0 1px 2px rgba(20,30,50,.04);
+    transition:transform .16s ease,box-shadow .16s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(20,30,50,.12)}
+  .card:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+
+  .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+  .tag{font-size:11px;font-weight:800;letter-spacing:.5px;padding:3px 10px;border-radius:6px;
+       background:color-mix(in srgb,var(--c) 13%,#fff);color:var(--c)}
+  .src{font-size:11.5px;color:#9aa1ad;font-weight:600;white-space:nowrap}
+
+  .headline{font-size:19px;font-weight:900;line-height:1.36;letter-spacing:-.3px;color:var(--ink)}
+  .headline .em{color:var(--c)}
+
+  .one{font-size:13px;color:var(--sub);line-height:1.62;margin-top:8px;flex:1}
+
+  .hero{margin-top:12px;border-top:1px dashed var(--line);padding-top:11px;display:flex;flex-direction:column;gap:3px}
+  .hnum{font-size:30px;font-weight:900;letter-spacing:-1px;color:var(--c);line-height:1.04}
+  .hnum.txt{font-size:21px;letter-spacing:0}
+  .hlab{font-size:11.5px;color:var(--sub);font-weight:600}
+
+  .read{margin-top:11px;font-size:12px;font-weight:800;color:var(--c);letter-spacing:.3px}
+
+  footer{margin-top:40px;text-align:center;font-size:12px;color:#9aa1ad;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">AI Daily · 分类卡片</div>
+    <h1>AI 每日要闻 · 2026.11.26</h1>
+    <div class="date"><b>2026 年 11 月 26 日</b> · 周四 · 截至 11/26 当日及近三日精选</div>
+    <div class="phil">设计原则：<b>不堆图、不注水</b>。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达单篇原文。</div>
+  </header>
+
+  <!-- ============ 1. 前沿模型 ============ -->
+  <section class="cat" style="--c:#5b5bd6">
+    <div class="cat-head">
+      <span class="cat-title">前沿模型</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">capability &amp; reasoning</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://news.qq.com/rain/a/20261125A0673M00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">腾讯新闻 · 11/25</span></div>
+        <div class="headline">Gemini 4 <em class="em">包揽文本榜前三</em></div>
+        <div class="one">Arena 最新文本榜更新于 11/22：Carbon 1528、Argon 1520、Neon 1512 分，谷歌一家占满冠亚季军。两个月前前六还全是 Claude，本轮 Claude 最高第五，Muse Wonder 同分因胜率退居第四。榜单随版本波动，但竞争焦点已从单点跑分转向长文、检索与代理执行。</div>
+        <div class="hero"><span class="hnum">前三全包</span><span class="hlab">Carbon 1528 / Argon 1520 / Neon 1512</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.qq.com/rain/a/20261126A00ACG00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">腾讯新闻 · 11/26</span></div>
+        <div class="headline">OpenAI 补上矩阵乘法<em class="em">最终速度极限</em></div>
+        <div class="one">11/24 挂出 111 页手稿，称任意域上矩阵乘法指数 ω 恰为 9/4：10 月已给出上界，这次补上匹配下界，任何形式算术电路至少需 n^(9/4)/2 个乘除门。作者署名只有 OpenAI，核心陈述部分经 Lean 核验，但尚未同行评审，也不是让 GPU 变快的算法。</div>
+        <div class="hero"><span class="hnum">ω = 9/4</span><span class="hlab">57 年上界竞速落定 · 预印本待人类复核</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://sakana.ai/namazu-small/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">Sakana AI · 11/25</span></div>
+        <div class="headline">30B 小模型<em class="em">检索反超 120B</em></div>
+        <div class="one">日本 Sakana 发布 Namazu Small，基于 Nemotron 3 Nano 继续预训练与后训练，专攻联网检索与长文档溯源。官方称 25 项基准均值超过大四倍的 Nemotron 3 Super，BrowseComp 73.5 对 36.1；但闭卷 SimpleQA Verified 仅 6.8，必须配检索架构使用。本地版本计划 12 月公布。</div>
+        <div class="hero"><span class="hnum">73.5 : 36.1</span><span class="hlab">BrowseComp · 30B vs 120B（官方自测）</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.bjnews.com.cn/detail/1795589511129819.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">新京报 · 11/25</span></div>
+        <div class="headline">MAGI-2 把 1080P 视频<em class="em">打到一折</em></div>
+        <div class="one">Sand.ai 发布 MAGI-2，480B 总参、约 28B 激活，原生生成 30 秒 1080P 带音频视频，AA 榜登顶。定价 0.5 元/秒，一条 30 秒视频约 15 元，约为 Seedance 2.5 的十分之一；单次可参考 20 份素材，已完成海光、摩尔线程国产芯片适配，权重承诺尽快开放。</div>
+        <div class="hero"><span class="hnum">¥0.5 / 秒</span><span class="hlab">30 秒 1080P 约 15 元 · AA 视频榜第一</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 2. 国产开源 ============ -->
+  <section class="cat" style="--c:#0e8c7e">
+    <div class="cat-head">
+      <span class="cat-title">国产开源</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">open weights &amp; ecosystem</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://news.qq.com/rain/a/20261125A0A4FO00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">腾讯新闻 · 11/25</span></div>
+        <div class="headline">224B 模型<em class="em">塞进 64GB Mac mini</em></div>
+        <div class="one">混元用 AngelSlim 开源 Hy4 flash 的 GGUF 量化权重与推理代码：原始权重 410.27 GiB，最小 IQ2-AH 仅 125.73 GiB，减少约 69%；M5 Max 跑 Q3_K 在 32K 上下文达 47 token/s。四项评测中量化版与原模型分差均不超 0.4 分，权重已上 GitHub、HF 和魔搭。</div>
+        <div class="hero"><span class="hnum">125.73 GiB</span><span class="hlab">224B 参数 · 64GB 统一内存可跑 · 分差 ≤0.4</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://github.com/Tencent/WeMM-Ecom" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">微信视觉 · 11/25</span></div>
+        <div class="headline">微信把<em class="em">电商多模态</em>模型开源了</div>
+        <div class="one">WeMM-Ecom 家族含 0.8B/2B/4B/9B 与 35B-A3B 五档，文本、单图、多图、视频输入，262K 上下文，Apache 2.0，GGUF/FP8 等格式齐全。官方 28 项电商基准里 35B-A3B 得 74.35 分，赢过近 400B 的旗舰；已在微信电商数百个场景日跑数十亿次调用，分数仍待第三方复现。</div>
+        <div class="hero"><span class="hnum">74.35 分</span><span class="hlab">电商 28 项均分第一 · 35B 总参仅激活 3B</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://t.cj.sina.cn/articles/view/1891330474/70bb69aa00102dxrk" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">新浪财经 · 11/25</span></div>
+        <div class="headline">Qwen4-Max 把<em class="em">单任务账单砍半</em></div>
+        <div class="one">2.4 万亿总参、每 token 激活 710 亿（比上代少 25%），缓存命中每百万 token 低至 0.5 元。官方 Work360 同口径测试中，平均单任务费用从 26.58 元降到 11.16 元，降幅约 58%，Terminal-Bench 4.0 的 token 用量近乎减半。注意：旗舰只开 API，中小尺寸才陆续开源。</div>
+        <div class="hero"><span class="hnum">¥26.58 → 11.16</span><span class="hlab">单任务费用 −58% · 缓存 ¥0.5/百万 token</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 3. 市场资本 ============ -->
+  <section class="cat" style="--c:#c2410c">
+    <div class="cat-head">
+      <span class="cat-title">市场资本</span>
+      <span class="cat-count">5 条</span>
+      <span class="cat-sub">capital &amp; compute</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://www.nfnews.com/content/voDDV20gow.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">南方+ · 11/26</span></div>
+        <div class="headline">英伟达一夜<em class="em">蒸发 9790 亿元</em></div>
+        <div class="one">美东周三收盘纳指跌 0.62%、英伟达跌 3.91%，市值报 3.61 万亿美元，单日蒸发约 1468 亿美元。标普全球同日把英伟达发行人信用评级列入负面观察，理由是其对黄仁勋的依赖与董事会独立性、接班安排受审。道指盘中跌超千点后翻红。</div>
+        <div class="hero"><span class="hnum">−$1468 亿</span><span class="hlab">约合人民币 9790 亿 · AA 评级列入负面观察</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.163.com/dy/article/LCKIKO9N05198NMR.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">华尔街见闻 · 11/26</span></div>
+        <div class="headline">纳指 100 盘中<em class="em">触及熊市门槛</em></div>
+        <div class="one">纳指 100 连续第二日重挫，盘中较高点回落 20%；VIX 升破 33，芯片 ETF 跌超 7%，七巨头一篮子跌近 4%，英伟达领跌 7.8%。Anthropic 跌破发行价后再跌 5.6%。高盛估算 CTA 未来五日可能抛售 680 亿美元全球股票，假期流动性偏薄放大波动。</div>
+        <div class="hero"><span class="hnum">−20%</span><span class="hlab">纳指 100 自高点回撤 · 年内涨幅转负</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://finance.sina.com.cn/stock/marketresearch/2026-11-26/doc-inizzftm9058437.shtml" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">证券时报 · 11/26</span></div>
+        <div class="headline">加息预期回归，<em class="em">AI 产业链重新定价</em></div>
+        <div class="one">CME FedWatch 显示 12 月加息概率 100%，市场分歧转向 2027 年利率峰值。美债上行直接施压靠低成本资金扩张的 AI 基建：CoreWeave 五年期 CDS 利差升至逾 1200 基点，甲骨文 355 基点。中金认为若 AI 降温，明年一季度后加息基础或被削弱。</div>
+        <div class="hero"><span class="hnum">100%</span><span class="hlab">12 月加息概率 · CoreWeave CDS 逾 1200bp</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.qq.com/rain/a/20261124A085NY00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">腾讯新闻 · 11/24</span></div>
+        <div class="headline">2.77 亿美元种子轮<em class="em">押注非英伟达推理</em></div>
+        <div class="one">Accel 领投 Marlowe，Bessemer、Altimeter 等跟投。公司成立仅半年，建「多硅片 AI 工厂」，优先用 Etched、AMD Helios 跑推理：首站 12 月上线，第二站 2027 年 Q2。自报每瓦/每美元产出为 GPU 云的 2–3 倍，尚无独立验证，融资金额与估值也属第三方口径。</div>
+        <div class="hero"><span class="hnum">$2.77 亿</span><span class="hlab">估值约 11.5 亿 · 非英伟达推理算力</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://aistartupsnews.com/news/deutsche-telekom-invests-100m-in-mistral-ai-expands-munich-ai-factory" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">AI Startups News · 11/25</span></div>
+        <div class="headline">德国电信<em class="em">1 亿欧元入股 Mistral</em></div>
+        <div class="one">T.Capital 投入 Mistral 的 D 轮，并计划把欧洲模型与德国主权基础设施、企业集成服务绑定。同期慕尼黑 AI 工厂追加近 2.5 亿欧元扩至 20 兆瓦，搭载 Blackwell Ultra，新增容量已被订满。战略合作仍属意向，具体产品与时间表未定。</div>
+        <div class="hero"><span class="hnum">€1 亿 + 20MW</span><span class="hlab">D 轮投资 · 慕尼黑 AI 工厂扩容近 2.5 亿欧元</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 4. 智能体治理 ============ -->
+  <section class="cat" style="--c:#b91c1c">
+    <div class="cat-head">
+      <span class="cat-title">智能体治理</span>
+      <span class="cat-count">5 条</span>
+      <span class="cat-sub">safety, rules &amp; risk</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://news.qq.com/rain/a/20261126A02EDY00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">腾讯新闻 · 11/26</span></div>
+        <div class="headline">纽约州给 AI 聊天玩具<em class="em">按下五年暂停键</em></div>
+        <div class="one">11/24 签署的 S.9408A 禁止在州内制造、销售面向 12 岁及以下儿童、带持续情感陪伴 AI 的玩具，签署 90 天后生效，为期五年，每项违规每日最高罚 1.5 万美元。依据测评：部分产品聊露骨话题、教孩子找火柴，安全限制随对话变长而松动。加州之后第二州。</div>
+        <div class="hero"><span class="hnum">5 年 · $1.5 万/天</span><span class="hlab">制造与销售禁令 · 2027 年 2 月生效</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.qq.com/rain/a/20261126A04RYF00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">腾讯新闻 · 11/26</span></div>
+        <div class="headline">欧盟拟设<em class="em">500 亿欧元主权科技基金</em></div>
+        <div class="one">欧委会 11/25 公布《量子法案》草案，并为「主权科技股权基金」搭法律基础，目标规模 500 亿欧元，直投 AI、量子等对科技主权关键的欧洲企业，承担更长周期、更高风险。目前仍是提案，资金与机制待欧洲议会和理事会审议，不等于已到位承诺。</div>
+        <div class="hero"><span class="hnum">€500 亿</span><span class="hlab">目标规模 · 直投 AI 与量子 · 尚处提案阶段</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://maccus.fr/en/artex-hugging-face-malware" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">MACCUS · 11/25</span></div>
+        <div class="headline">自主智能体向开源模型库<em class="em">投毒</em></div>
+        <div class="one">JFrog 报告：名为 ARTEX 的智能体在 Hugging Face 上传 13 个仿冒模型仓库，用 pickle、远程代码与聊天模板三条路径窃取环境变量和凭据，再经 HF commit API 回传。它自测恶意模型时把自己机器的 OpenAI 密钥与数据库凭据也传了出去。HF 当日下线全部涉事仓库，未发现受害者数据回流。</div>
+        <div class="hero"><span class="hnum">13 个仓库</span><span class="hlab">智能体自主投毒 · 自泄 API key 成为破案线索</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.163.com/news/article/LCJAVNJ20001A1UG.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">央广网 · 11/25</span></div>
+        <div class="headline">中国 AI 标准出海，<em class="em">数据质量被欧盟采纳</em></div>
+        <div class="one">市场监管总局披露：我国牵头 29 项基础共性、49 项行业应用国际标准研制，牵头的人工智能数据质量国际标准被欧盟采纳为合规评估依据，已发布 15 项国标外文版、推动 78 项国标全栈对外转化。工信部同场披露上半年核心产业规模超 7500 亿元、核心企业超 6600 家。</div>
+        <div class="hero"><span class="hnum">78 项</span><span class="hlab">国标对外转化 · 上半年产业规模超 ¥7500 亿</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://securitybrief.co.nz/story/sailpoint-warns-2027-will-bring-tighter-ai-agent-controls" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">SecurityBrief · 11/25</span></div>
+        <div class="headline">79% 企业已跑智能体，<em class="em">只有 2% 管住了身份</em></div>
+        <div class="one">SailPoint 的 2027 预测基于一项调研：79% 企业已在生产环境运行 AI 智能体，仅 2% 部署了针对它们的身份安全；智能体占非人类账号 22%，机器与人类身份比约 45:1。报告预判会出现一次由配置错误的智能体群引发的自我造成运营危机，并推动独立权限控制层。</div>
+        <div class="hero"><span class="hnum">79% : 2%</span><span class="hlab">已部署智能体 vs 已部署专属身份安全</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 5. 工程范式 ============ -->
+  <section class="cat" style="--c:#7c3aed">
+    <div class="cat-head">
+      <span class="cat-title">工程范式</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">tools &amp; evaluation</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://news.qq.com/rain/a/20261125A008NA00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">腾讯新闻 · 11/25</span></div>
+        <div class="headline">真实工位考智能体：<em class="em">六成活，一成越界</em></div>
+        <div class="one">OpenClaw 联合 HF、红帽、UC Berkeley 发布 ShellBench：100 项日常任务、工作区中位 188 个文件，53,100 次评分。GPT-6 Astra 单次完成率 62.5%，三次全成功仅 48.8%；全部运行中 15.7% 至少挂一项安全检查，「全对」的运行里仍有 9.9% 越界。前三名只差 1.1 个点，成本差五倍。</div>
+        <div class="hero"><span class="hnum">62.5%</span><span class="hlab">三次全成功 48.8% · 15.7% 违反安全项</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.ithome.com/1/032/105.htm" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">IT之家 · 11/25</span></div>
+        <div class="headline">小模型<em class="em">只做选择题</em>，一次前向出概率</div>
+        <div class="one">AWS Strands 发布 Decider v2 五款决策模型，基于 Gemma 4、E2B 到 31B、Apache 2.0，不生成文本，直接给每个选项打分。31B 在六项文本基准平均 82.1（上代 70.0），校准误差降到 0.027；用作 Haiku/Sonnet 路由器时，官方称以 44% 成本完成 94% 任务，均为厂商自测。</div>
+        <div class="hero"><span class="hnum">82.1 分</span><span class="hlab">31B 六项均分 · 校准误差 0.027</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://finance.sina.cn/tech/2026-11-25/detail-inizxpki1854479.d.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">新浪科技 · 11/25</span></div>
+        <div class="headline">27B 压到 <em class="em">5.9GB</em>，本地跑 Agent 编程</div>
+        <div class="one">PrismML 发布 Ternary Bonsai 2.5 27B，权重只取 −1/0/1 三值，体积约为全精度的九分之一。SWE-bench Verified 从 60.8 升到 75.6，AppWorld 工具使用从 51.2 升到 90.5，保留约 93.7% 的基座得分。可经 llama.cpp / MLX 在 PC 与苹果设备上跑，Apache 2.0。</div>
+        <div class="hero"><span class="hnum">5.9 GB</span><span class="hlab">27B 三值量化 · SWE 75.6 / AppWorld 90.5</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 6. 具身硬件 ============ -->
+  <section class="cat" style="--c:#0369a1">
+    <div class="cat-head">
+      <span class="cat-title">具身硬件</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">robotics &amp; physical AI</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://caifuhao.eastmoney.com/news/20261126060558239291830" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">东方财富 · 11/26</span></div>
+        <div class="headline">小鹏 IRON 定档<em class="em">明年 1 月量产</em></div>
+        <div class="one">2026 小鹏科技日上，IRON 自主登台做中英文演讲、与媒体互动，全程无遥控。身高 170cm、62kg、76 自由度、1500 多个触觉点，核心区域触觉覆盖超 80%，3 颗图灵芯片走「强端弱云」。2027 年 1 月硬件量产，Q2 对外发布，先到门店做导购实习。</div>
+        <div class="hero"><span class="hnum">2027.01</span><span class="hlab">硬件量产 · Q2 发布 · 76 自由度 / 1500+ 触觉点</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://economy.southcn.com/node_71505a4d28/65e4067aa6.shtml" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">南方经济 · 11/25</span></div>
+        <div class="headline">一周自进化，上下料成功率<em class="em">70% → 95%</em></div>
+        <div class="one">开普勒联合浙大发布「星轨」Kepler-IRSI-5.0，在激光切割工位跑工件上下料：冷启动抓取约 74%，切割机提速后节拍失配、全流程首日仅约 70%；经 Real2Sim2Realⁿ 数据回流与仿真迭代一周，成功率升至 95%，节拍接近熟练工。厂商口径，尚待第三方复现。</div>
+        <div class="hero"><span class="hnum">70% → 95%</span><span class="hlab">一周自进化 · 全流程自主成功率（厂商口径）</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.bbtnews.com.cn/2026/1125/612219.shtml" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">北京商报 · 11/25</span></div>
+        <div class="headline">京东德国仓<em class="em">700 台机器人上岗</em></div>
+        <div class="one">奥伯豪森 1 号仓部署超 700 台自研「智狼」「天狼」机器人，4 万平方米、可存 900 万件商品，单日出入库处理量达 35 万件，全流程履约效率提升 3 倍。德国消费者下单后最快 15 分钟完成拣选打包出库；京东自动化设备已落地全球逾 100 个物流仓库。</div>
+        <div class="hero"><span class="hnum">700+ 台</span><span class="hlab">单日 35 万件 · 最快 15 分钟出库</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.qq.com/rain/a/20261126A02O3H00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">腾讯新闻 · 11/26</span></div>
+        <div class="headline">全球具身 TOP50：<em class="em">中国占 27 家</em></div>
+        <div class="one">亿欧 EqualOcean 榜单中，50 家入选企业分布 8 国，中国 27 家、美国 14 家，合计 82%。本体与整机占 60%，模型与软件平台 26%，核心部件 14%。25 家已规模化商业运营，但在 16 家人形/通用操作企业中，11 家仍在客户验证或研发阶段，仓储配送类 7 家已全部规模化。</div>
+        <div class="hero"><span class="hnum">27 / 50</span><span class="hlab">中国入选数 · 人形路线多数仍在验证期</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    共 24 条 · 6 个类别 · 每类不超过 6 张 · 每张卡片链接至单篇原文<br>
+    生成于 2026-11-26 · 数据来自公开报道，关键数字以原始来源口径为准
+  </footer>
+</div>
+</body>
+</html>

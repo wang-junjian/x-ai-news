@@ -1,0 +1,322 @@
+{
+ "date": "2026-11-12",
+ "title": "AI 每日要闻 · 2026.11.12",
+ "date_label": "2026 年 11 月 12 日",
+ "weekday": "周四",
+ "subtitle": "2026 年 11 月 12 日 · 周四 · 截至 11/12 当日及本周精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 17,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & efficiency",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY5NzQ3NTQ3Mw==&mid=2247483869&idx=1&sn=423757eeddb4d3b384ef95f9dd7cf95a&chksm=f5bb6353ae6302639607c9aa6655fa2d2c8d1cbf80b52cc9e3b25685b2cc7382fa89241b8a08#rd",
+     "tag": "前沿模型",
+     "src": "阿里 / AI早报 · 11/11-12",
+     "headline": "阿里官宣 Qwen4-Max 预览",
+     "ems": [
+      "Qwen4-Max"
+     ],
+     "one": "旗舰预览版 qwen4-max-preview 上线，支持 100 万 Token 上下文、单次最多约 39.3 万 Token 输出；强在复杂编程、前端设计与智能体执行。仅 Token Plan 订阅、不开按量，并计划 11/25 24:00 下线。",
+     "hnum": "100 万",
+     "hlab": "上下文 · 11/25 下线"
+    },
+    {
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+     "tag": "前沿模型",
+     "src": "Google 官方 · 11/10-12",
+     "headline": "Google Gemini 4 Carbon 限时价开放",
+     "ems": [
+      "Gemini 4 Carbon"
+     ],
+     "one": "向付费开发者与企业开放，首发每百万输入 $2、输出 $10（持续至 11/30，12/1 起翻倍）；CursorBench 4.0、AutomationBench 登顶，单任务成本不到次优外部模型一半。",
+     "hnum": "$2/$10",
+     "hlab": "11/30 后翻倍"
+    },
+    {
+     "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+     "tag": "前沿模型",
+     "src": "Anthropic 官方 · 11/10-11",
+     "headline": "Anthropic 发布 Whiteboards / Sheets / Data",
+     "ems": [
+      "Whiteboards / Sheets / Data"
+     ],
+     "one": "共享白板、可协同的电子表格、更名后的 Claude Data（数据故事+认证查询+实时共享）测试版全量开放；Claude 从\"助手\"向\"AI 原生办公平台\"演进，Adobe、Atlassian 可直接嵌入。",
+     "hnum": "3 件套",
+     "hlab": "面向所有付费计划"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "从\"借船\"到\"造船\"",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://segmentfault.com/a/1190000048392120",
+     "tag": "国产开源",
+     "src": "美团 / 新浪 · 11/11-12",
+     "headline": "美团开源 LongCat-2.5：1.6 万亿",
+     "ems": [
+      "LongCat-2.5"
+     ],
+     "one": "总参约 1.6 万亿、激活约 480 亿的 MoE 多模态，MIT 协议可免费商用；全程基于国产算力集群训练，Terminal Bench v2.1 88.4（上代 70.8），支持百万级上下文。",
+     "hnum": "1.6 万亿",
+     "hlab": "MIT 开源 · 纯国产算力"
+    },
+    {
+     "url": "https://www.minimax.cn/blog/minimax-h3-image",
+     "tag": "国产开源",
+     "src": "MiniMax（官方） · 11/10-11",
+     "headline": "MiniMax 开源 H3-Image：4K 进入 10 秒",
+     "ems": [
+      "H3-Image"
+     ],
+     "one": "开放权重图像生成/编辑模型，4096×4096（16MP）最快约 10 秒出图，达主流 5×；最强指令遵循，支持最多 16 张参考图；首周 4K 及以上五折。",
+     "hnum": "10 秒",
+     "hlab": "16MP 4K · 16 张参考"
+    },
+    {
+     "url": "https://blog.csdn.net/Smoothly_Lu/article/details/170487095",
+     "tag": "国产开源",
+     "src": "腾讯混元 / CSDN · 11/11",
+     "headline": "腾讯 混元 Hy4 登陆 OpenRouter",
+     "ems": [
+      "混元 Hy4"
+     ],
+     "one": "混元 Hy4 在模型路由平台 OpenRouter 上线，面向全球开发者开放调用；此前 Hy4 正式版主打视觉理解与 Computer Use 能力，进一步扩大国产模型海外可用面。",
+     "hnum": "Hy4",
+     "hlab": "全球路由可用"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c81e8c",
+   "sub": "钱往哪走",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://news.china.com/socialgd/10000169/20261111/49859227.html",
+     "tag": "市场资本",
+     "src": "中华网 / 中证报 · 11/11-12",
+     "headline": "Anthropic IPO 获数倍超额认购",
+     "ems": [
+      "IPO 获数倍超额认购"
+     ],
+     "one": "发行价 $70–78、完全稀释估值最高约 1.4 万亿美元、募资最高约 904 亿美元；谷歌、英伟达、微软等七家拟私募配售合计 260 亿美元。最快 11/19 登陆纳斯达克（代码 ANT）。",
+     "hnum": "$1.4T",
+     "hlab": "史上最大 IPO 候选 · 七巨头配售 $260 亿"
+    },
+    {
+     "url": "https://www.wsj.com/business/earnings/openai-continues-to-suffer-heavy-losses-as-revenue-rises-to-10-billion-d2a96bbb",
+     "tag": "市场资本",
+     "src": "华尔街日报 · 11/10",
+     "headline": "OpenAI 披露 Q3 营收约 $10B",
+     "ems": [
+      "Q3 营收约 $10B"
+     ],
+     "one": "据《华尔街日报》，三季度营收环比增约 50% 至 100 亿美元，经营亏损从 101 亿扩至 109 亿；CFO 称年化收入约 500 亿，企业业务环比翻倍，企业与消费者收入各占一半。",
+     "hnum": "$10B",
+     "hlab": "亏损扩至 $10.9B"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LBH7T6OC05198UNI.html",
+     "tag": "市场资本",
+     "src": "智通财经 / 网易 · 11/12",
+     "headline": "AI 算力链 大反攻：费半 +5.7%",
+     "ems": [
+      "大反攻"
+     ],
+     "one": "美东 11/11 收盘，纳指 100 +2.28%、费半约 +5.7% 全涨；美光 +11.89%、英伟达 +2.9%、博通 +4%。CoreWeave 超预期财报（未来三月约 $90 亿预付款）缓解融资担忧，但华尔街称未见底。",
+     "hnum": "+5.7%",
+     "hlab": "费半全涨 · CoreWeave 超预期"
+    },
+    {
+     "url": "https://www.linkedin.com/posts/alexatallah_stripe-has-officially-acquired-openrouter-activity-7526008706954592256-ke3T",
+     "tag": "市场资本",
+     "src": "OpenRouter CEO / 彭博 · 11/11",
+     "headline": "Stripe 收购 OpenRouter（约 $70 亿+）",
+     "ems": [
+      "OpenRouter"
+     ],
+     "one": "全球最大 AI 模型 API 聚合平台 OpenRouter 正式并入 Stripe，开发者与企业用户超 1000 万；据彭博交易额超 70 亿美元，双方承诺各模型继续平等竞争，优化企业 Token 路由。",
+     "hnum": "10M+",
+     "hlab": "开发者用户 · 优化 Token 路由"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#e07b39",
+   "sub": "代理经济的规则墙",
+   "count": "2 条",
+   "cards": [
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzcwMDQ3NjMxMA==&mid=2247483716&idx=1&sn=aeae972470d0318dc1395c137c2e1f9c&chksm=f5d46a1d4e305f807d3b091c7ae4c9e8ff7e53cea277c7a5bcf1cf5d2b41e517e570ae3fe022#rd",
+     "tag": "智能体治理",
+     "src": "国家网信办 / AI晨间内参 · 11/11-12",
+     "headline": "网信办 AI 拟人化互动 管理办法征意",
+     "ems": [
+      "AI 拟人化互动"
+     ],
+     "one": "《人工智能拟人化互动服务管理暂行办法（征求意见稿）》以安全评估、算法备案、特殊群体保护为抓手，应对 AI 伴侣、AI 助教带来的成瘾性、心理操控与隐私风险。",
+     "hnum": "征求意见",
+     "hlab": "拟人化监管 · 特殊群体保护"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY5NzQ3NTQ3Mw==&mid=2247483869&idx=1&sn=423757eeddb4d3b384ef95f9dd7cf95a&chksm=f5bb6353ae6302639607c9aa6655fa2d2c8d1cbf80b52cc9e3b25685b2cc7382fa89241b8a08#rd",
+     "tag": "智能体治理",
+     "src": "COP31 / AI早报 · 11/11-12",
+     "headline": "COP31 推动 AI 能耗公开",
+     "ems": [
+      "AI 能耗公开"
+     ],
+     "one": "主席国土耳其发起《安塔利亚 AI 宣言》，推动公开 AI 能耗、水耗与环境影响；Hugging Face 前气候负责人推动\"AI 能源评分\"标签，让开发者横向比较模型能效。",
+     "hnum": "安塔利亚宣言",
+     "hlab": "能效标签 · 走出黑箱"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#2c6fbb",
+   "sub": "从\"写代码\"到\"指挥系统\"",
+   "count": "2 条",
+   "cards": [
+    {
+     "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+     "tag": "工程范式",
+     "src": "OpenAI 官方 · 11/10",
+     "headline": "OpenAI 推 Business Hub 与商家智能体",
+     "ems": [
+      "Business Hub"
+     ],
+     "one": "企业可认领商家档案、看聚合洞察、对美电商/在线服务开放 Business Agent（从档案拉起标注明确的侧边对话），并可绑定 ChatGPT Ads；ChatGPT 周活约 12 亿。",
+     "hnum": "12 亿",
+     "hlab": "周活 · Business Agent · 绑定广告"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzcwMDQ3NjMxMA==&mid=2247483716&idx=1&sn=aeae972470d0318dc1395c137c2e1f9c&chksm=f5d46a1d4e305f807d3b091c7ae4c9e8ff7e53cea277c7a5bcf1cf5d2b41e517e570ae3fe022#rd",
+     "tag": "工程范式",
+     "src": "xAI / AI晨间内参 · 11/11-12",
+     "headline": "xAI 上线 Grok Voice 3.0 语音 API",
+     "ems": [
+      "Grok Voice 3.0"
+     ],
+     "one": "马斯克旗下 xAI 的 Grok Voice 3.0 正式上线，定价每分钟 $0.08，把实时 AI 语音交互成本推向新低，对智能硬件、呼叫中心等形成直接冲击。",
+     "hnum": "$0.08/分钟",
+     "hlab": "实时语音 · 冲击硬件与客服"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#1f9e6b",
+   "sub": "AI 走进真实物理世界",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+     "tag": "具身硬件",
+     "src": "NVIDIA / CoRL · 11/9",
+     "headline": "英伟达 GR00T 2 机器人动作模型",
+     "ems": [
+      "GR00T 2"
+     ],
+     "one": "基于 Cosmos 的开放世界动作模型，含 10 万小时人类第一视角数据；单次示范平均成功率 71%、五次 95%；Isaac Lab 3.0 配 Newton 训练吞吐达 2.5×，聚焦灵巧操作与跨机体迁移。",
+     "hnum": "95%",
+     "hlab": "5 次示范成功率 · 吞吐 2.5×"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzYzNTc3MjMzMQ==&mid=2247484374&idx=1&sn=09bf7fcfe160f1a02e00d827dcbc88fb&chksm=f1dd7dfc84c6ea4776c4570c6b7180c91cde891b817bb6843c8a4e6f968890a07327479ef3fd#rd",
+     "tag": "具身硬件",
+     "src": "上海交大 / 新华财经 · 11/11",
+     "headline": "上海交大 人形机器人 142 拍乒乓",
+     "ems": [
+      "人形机器人"
+     ],
+     "one": "进博会上，上海交大团队的人形机器人完成 142 拍乒乓对打，全程自主感知与击球，改写此前纪录；物理智能开源平台 Hitch Open 同步首发。",
+     "hnum": "142 拍",
+     "hlab": "自主感知 · 改写纪录"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzcwMDQ3NjMxMA==&mid=2247483716&idx=1&sn=aeae972470d0318dc1395c137c2e1f9c&chksm=f5d46a1d4e305f807d3b091c7ae4c9e8ff7e53cea277c7a5bcf1cf5d2b41e517e570ae3fe022#rd",
+     "tag": "具身硬件",
+     "src": "北京 / AI晨间内参 · 11/12",
+     "headline": "北京出台 具身智能机器人 行动方案",
+     "ems": [
+      "具身智能机器人"
+     ],
+     "one": "计划到 2028 年培育不少于 200 家相关科技企业与创新主体，建立企业上市\"一对一\"服务机制，以政策驱动具身智能产业集聚与规模化落地。",
+     "hnum": "200 家",
+     "hlab": "2028 目标 · 上市服务机制"
+    }
+   ]
+  }
+ ],
+ "footer_declared": 22,
+ "updated_at": "2026-11-12T09:00:50+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 5,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11"
+  ],
+  "items": [
+   {
+    "headline": "Anthropic Fable 5.2 / Mythos 5.2 冲 IPO",
+    "url": "https://www.stcn.com/article/detail/4329853.html",
+    "cat": "前沿模型",
+    "reason": "url_rewrite",
+    "first_date": "2026-11-10",
+    "score": 0.89
+   },
+   {
+    "headline": "百度开源 文心 5.5 Flash Base",
+    "url": "https://www.llm-releases.com/changelog",
+    "cat": "国产开源",
+    "reason": "title",
+    "first_date": "2026-11-11",
+    "score": 1.0
+   },
+   {
+    "headline": "浙大发布 《人工智能法》2.0",
+    "url": "https://www.163.com/dy/article/LBDJP69A0514D3UH.html",
+    "cat": "智能体治理",
+    "reason": "url_rewrite",
+    "first_date": "2026-11-11",
+    "score": 0.88
+   },
+   {
+    "headline": "Google 预览 Antigravity /swarm 多智能体",
+    "url": "https://news.supwil.com/en/news/ai-tech/2026-11-10",
+    "cat": "工程范式",
+    "reason": "title",
+    "first_date": "2026-11-11",
+    "score": 1.0
+   },
+   {
+    "headline": "DeepMind 发布 Gemini Robotics 2.5",
+    "url": "https://news.qq.com/rain/a/20261111A03OUW00",
+    "cat": "具身硬件",
+    "reason": "title",
+    "first_date": "2026-11-11",
+    "score": 1.0
+   }
+  ],
+  "at": "2026-11-12T09:00:50+08:00"
+ }
+}

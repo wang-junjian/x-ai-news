@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-03",
+ "title": "AI 每日要闻 · 2026.12.03",
+ "date_label": "2026 年 12 月 3 日",
+ "weekday": "周四",
+ "subtitle": "2026 年 12 月 3 日 · 周四 · 截至 12/03 当日及近三日精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达单篇原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 23,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & reasoning",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+     "tag": "前沿模型",
+     "src": "VentureBeat · 12/02",
+     "headline": "谷歌语音模型首响 0.39 秒",
+     "ems": [
+      "首响 0.39 秒"
+     ],
+     "one": "12/2 谷歌发布 Gemini 4 Live 与 Live Translate。首字音频延迟从上代 1 秒以上压到 0.39 秒、提速逾 3 倍；高思考档 Tau Voice v2 从 65.1% 升至 79.6%，需要多步调用工具时先应答再并行干活。翻译版覆盖 70 多种语言，起译等待由 3.2 秒降至 1.83 秒，全部音频携带 SynthID 水印。",
+     "hnum": "0.39 秒",
+     "hlab": "首音频延迟 · 2000+ 预设语音 · 12/10 智能眼镜同步搭载"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261202A0ARO700",
+     "tag": "前沿模型",
+     "src": "腾讯新闻 · 12/02",
+     "headline": "OpenAI 网安模型GPT-6.2 Cyber 上云",
+     "ems": [
+      "GPT-6.2 Cyber"
+     ],
+     "one": "在 re:Invent 2026 上，奥尔特曼与 AWS CEO 同台宣布：GPT-6.2 Cyber 即将登陆 Amazon Bedrock，符合条件客户可经 API、Codex、Bedrock 提前使用；GPT-6 Cyber 已在 Daybreak Red 开放，摩根大通用于红队渗透。OpenAI 另向医疗、金融、能源等七类关键行业投放总额 2500 万美元 AWS 抵扣额度，每家最高 5 万美元。",
+     "hnum": "$2500 万",
+     "hlab": "安全模型试用额度 · 每家上限 $5 万 · 首个云厂商×AI 实验室联合 FDE 计划"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261202A0FLG000",
+     "tag": "前沿模型",
+     "src": "21 世纪经济报道 · 12/02",
+     "headline": "英伟达预告Nemotron 4 与 8B 决策模型",
+     "ems": [
+      "Nemotron 4"
+     ],
+     "one": "华盛顿 GTC 上，英伟达公布新一代开放多模态模型家族 Nemotron 4，主攻长时间运行的编程智能体与企业知识工作；首款 Super 版 2027 年初交付，智能体任务 Token 生成速度最高达同类 5 倍。同时公布 80 亿参数决策模型 Nemotron 3.5 Decision，负责工具选择与算力调度，复杂问题再交给大模型或人工。",
+     "hnum": "5×",
+     "hlab": "Token 吞吐目标 · 8B 决策模型 12 月中旬开放 · 训练数据与工具同步开源"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LD6VJUS305566SCS_pdya11y.html",
+     "tag": "前沿模型",
+     "src": "网易 · 12/02",
+     "headline": "即梦 Seed3D 3.0 全球首发",
+     "ems": [
+      "Seed3D 3.0"
+     ],
+     "one": "12/2 字节把 3D 生成模型推进创作者桌面：即梦 3.0 支持最多 6 张多视角图片协同输入，把「多视角角色 + 三维场景 + 导演台打光摆位」合进同一工作流。此前 2.0 盲测中，约 60 位专业建模者用 200 个案例两两盲评，纯几何形态胜率 65.1%–98.3%，带 PBR 材质纹理胜率 69.0%–89.9%。",
+     "hnum": "6 张图",
+     "hlab": "多视角直出 3D · PBR 材质盲测胜率最高 89.9% · 进入影视工作流前端"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "open weights & ecosystem",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://wap.sciencenet.cn/mobile.php?cat=T&id=575642&mobile=1&type=detail",
+     "tag": "国产开源",
+     "src": "科学网 · 12/01",
+     "headline": "百度开源文心 Unlimited SVG",
+     "ems": [
+      "文心 Unlimited SVG"
+     ],
+     "one": "12/1 百度开源 Unlimited SVG：像画师临摹一样识别物体、区分前后景、推理遮挡关系，逐层重绘成带精确坐标、分组与图层信息的可编辑 SVG，可重新渲染做像素级验证。输入侧把 2048×2048 图压成 1024 个视觉 Token，解码侧 MoE 每 Token 仅激活约 0.5B 参数，仍能实时生成逾 1 万 Token 的复杂矢量图。",
+     "hnum": "0.5B",
+     "hlab": "激活参数 · 1 万+ Token 实时生成 · 已上 Hugging Face / GitHub"
+    },
+    {
+     "url": "https://www.cnr.cn/tech/techgd/20261202/t20261202_527890265.shtml",
+     "tag": "国产开源",
+     "src": "央广网 · 12/02",
+     "headline": "混元 Hy4 单日调用破 100 万亿 Token",
+     "ems": [
+      "破 100 万亿 Token"
+     ],
+     "one": "12/2 腾讯混元宣布 Hy4 系列单日 Token 调用量首破 100 万亿，刷新该系列纪录。OpenCode 数据显示，11/16–11/30 两周内 Hy4 flash 累计处理 125 万亿 Token、试用独立用户 16.48 万。Hy4 flash 每百万 Token 输入 0.5 元、输出 2 元、缓存命中 0.02 元，最小 GGUF 量化权重约为原版 30%，可在消费级设备部署。",
+     "hnum": "100 万亿",
+     "hlab": "单日 Token 调用 · 16.48 万海外试用用户 · 两款模型均已开源"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261202A088TS00",
+     "tag": "国产开源",
+     "src": "腾讯新闻 · 12/02",
+     "headline": "GLM-5.4 API 正式上线",
+     "ems": [
+      "API 正式上线"
+     ],
+     "one": "12/2 智谱宣布 GLM-5.4 API 上线开放平台 BigModel.cn，价格与上代持平。该模型采用 Loop Transformer，共享层循环复用、参数量不变而推理更深，智能水平对标 2–3T 级；原生支持图像、视频、文件输入，1M 上下文、最大输出 128K，并把编程扩展到视频制作、游戏开发、3D 建模与机械设计。",
+     "hnum": "1M",
+     "hlab": "上下文窗口 · 最大输出 128K · Loop Transformer 对标 2–3T 级模型"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c2410c",
+   "sub": "capital & compute",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261202A0GSNU00",
+     "tag": "市场资本",
+     "src": "腾讯新闻 · 12/02",
+     "headline": "杰夫·迪恩新公司种子轮 12 亿美元",
+     "ems": [
+      "种子轮 12 亿美元"
+     ],
+     "one": "12/2 由谷歌 DeepMind 前首席科学家杰夫·迪恩联合创立的 Discovery Loop 宣布完成 12 亿美元种子轮，Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Alphabet 跟投；辛顿、杨立昆、李飞飞等 200 多位个人投资者入局。公司今年 8 月成立，目标是用 AI 自主解决机器学习、科学与工程问题。",
+     "hnum": "$12 亿",
+     "hlab": "史上最大种子轮之一 · 43 人团队 · 已跑 5000+ 轮自动改进循环"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261202A0AV9H00",
+     "tag": "市场资本",
+     "src": "腾讯新闻 · 12/02",
+     "headline": "OpenAI 拟部署300 兆瓦自研芯片",
+     "ems": [
+      "300 兆瓦自研芯片"
+     ],
+     "one": "据 The Information，OpenAI 正与软银旗下 SB Energy 洽谈，在其德州 1.2 吉瓦园区安装约 300 兆瓦自研推理芯片 Jalapeño（与博通共同设计，9 个月完成流片）。建设债务由 SB Energy 承担、OpenAI 以租户付租；但贷款利率逼近 20%，芯片预计 2027 年底才大批量出货，实际性能尚未公开验证。",
+     "hnum": "300 MW",
+     "hlab": "1.2 GW 园区一期 · 融资利率近 20% · 2027 年底才大规模出货"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661851782&idx=1&sn=9d840d7c265992524d2c2c0d7dc69de6&chksm=bc0f7489848fae61a3ac4abe59af54194ab25e4a650485188681b2191572278606a62af93803#rd",
+     "tag": "市场资本",
+     "src": "第一财经 · 12/02",
+     "headline": "英伟达把算力送上近地轨道",
+     "ems": [
+      "送上近地轨道"
+     ],
+     "one": "华盛顿 GTC 上，英伟达与 SpaceX 联合设计轨道数据中心 Kyber Galaxy：保留 Vera Rubin NVL72 的 72 颗 Rubin GPU + 36 颗 Vera CPU，体积约为地面版 1/3，以 PCB 替代线缆、太阳能供电、辐射散热，计划 2027 年发射。FCC 已于 11/25 有条件批准 SpaceX 部署最多 100 万颗卫星建设轨道数据中心。",
+     "hnum": "2027 年",
+     "hlab": "Kyber Galaxy 发射计划 · 体积 1/3 · 太阳能供电 + 真空辐射散热"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261202A03SFY00",
+     "tag": "市场资本",
+     "src": "财联社 · 12/02",
+     "headline": "Meta 开售 $299 AI 挂件",
+     "ems": [
+      "$299 AI 挂件"
+     ],
+     "one": "12/2 Meta 宣布随身 AI 设备 Muse Charm 售价 299 美元，美国用户附赠一年 Verizon 5G；掌心大小、2 英寸 OLED、前后双摄、指纹解锁、续航最长 24 小时，可脱离手机独立调用个人智能体 Muse 处理邮件、日程与购物。Muse App 月活已破 1000 万，但 Humane AI Pin 的前车之鉴仍在。",
+     "hnum": "$299",
+     "hlab": "独立 5G + 24h 续航 · Muse 月活超 1000 万 · 扎克伯格押注新入口"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#b91c1c",
+   "sub": "safety & accountability",
+   "count": "5 条",
+   "cards": [
+    {
+     "url": "https://dailysecurityreview.com/cyber-security/cisa-warns-of-numerous-attacks-using-ai-agentic-offensive-tools",
+     "tag": "智能体治理",
+     "src": "Daily Security Review · 12/01",
+     "headline": "CISA 警告智能体攻击框架已入政府网络",
+     "ems": [
+      "智能体攻击框架"
+     ],
+     "one": "12/1 美国 CISA 通报：截至 11 月已处置多起由 ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI 等智能体攻击框架参与的入侵，目标覆盖联邦机构、州与地方政府及关键基础设施。FBI 称部分 ARTEX 攻击从初始进入到提权不足 3 小时——攻击手法没变，变的是速度与规模。",
+     "hnum": "< 3 小时",
+     "hlab": "从入侵到提权 · 5 款框架被点名 · 补丁周期须按小时重算"
+    },
+    {
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "tag": "智能体治理",
+     "src": "The Verge · 12/02",
+     "headline": "Meta：不标 AI 就不推荐",
+     "ems": [
+      "不标 AI 就不推荐"
+     ],
+     "one": "12/2 起 Instagram 与 Facebook 把 AI 标注要求扩展到逼真图片：凡「普通人可能误认为真实」的图片、视频、音频必须自己声明，否则不进入推荐流；反复不标注，整个账号都可能失去推荐资格。平台会在发布前提示疑似 AI 信号，误判可申诉；Meta 也承认检测无法覆盖全部内容。",
+     "hnum": "标注 = 分发资格",
+     "hlab": "覆盖图 / 视频 / 音频 · 累犯账号级限流 · 发布前预警 + 申诉通道"
+    },
+    {
+     "url": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html",
+     "tag": "智能体治理",
+     "src": "工信部 · 12/02",
+     "headline": "人形机器人伦理强制国标立项",
+     "ems": [
+      "伦理强制国标"
+     ],
+     "one": "12/2 工信部公示《人形机器人 伦理设计要求》等 9 项强制性国标制修订计划，公示期 12/3–12/9。拟要求开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需主动确认、配备情感模式一键关闭、禁止诱导情感依赖、设备绑定唯一不可篡改编码，并覆盖数据隐私、责任追溯与报废销毁。",
+     "hnum": "9 项",
+     "hlab": "强制性国标 · 伦理设计首次纳入 · 12/3–12/9 公开征求意见"
+    },
+    {
+     "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741675.shtml",
+     "tag": "智能体治理",
+     "src": "中国新闻网 · 12/02",
+     "headline": "北京布局200 个高质量数据集",
+     "ems": [
+      "200 个高质量数据集"
+     ],
+     "one": "12/2 发布《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》：到 2028 年建成 200 个高质量数据集，服务 100 个行业模型和智能体应用，落地 100 个场景，建设 10 个「模数共振」空间，培育 50 家数据智能企业。具身智能方向将打造国家级人形机器人数据训练场与具身数据开源平台。",
+     "hnum": "200 个",
+     "hlab": "高质量数据集 · 14 条措施 · 数据沙盒「敏感入盒、合规出盒」"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261203A042QD00",
+     "tag": "智能体治理",
+     "src": "财联社 · 12/03",
+     "headline": "美国官方：AI 未攻破加密，但快升级",
+     "ems": [
+      "AI 未攻破加密"
+     ],
+     "one": "白宫国家网络总监办公室、NSA 与 CISA 12/2 联合声明：与科技企业磋商后评估，近期 AI 进展「并未对加密技术构成即时且广泛的威胁」，点名的算法与产品均无。背景是 Anthropic 11/30 披露格密码理论弱点。NSA 仍敦促国家安全系统立即向后量子密码迁移，防范「先窃取、后解密」。",
+     "hnum": "暂无即时威胁，迁移要快",
+     "hlab": "三机构联合声明 · 不点名算法 · 后量子密码 PQC 成硬任务"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#0e7490",
+   "sub": "building & shipping",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "tag": "工程范式",
+     "src": "OpenAI 官方 · 12/02",
+     "headline": "主动智能体 Dots 下放到 Plus",
+     "ems": [
+      "Dots 下放到 Plus"
+     ],
+     "one": "12/2 OpenAI 把 Dots 推向全球 ChatGPT Plus，并覆盖 Pro、Business Standard / Premium，Enterprise 默认开启、2027/1/13 前免费。它会盯账单涨价、查降价退款、跨网站找房源、发现排期冲突并调班；美国用户经授权可用 ChatGPT Wallet 付款。ChatGPT 周活 12 亿、付费订阅超 1 亿。",
+     "hnum": "$20/月",
+     "hlab": "入口价从 $100 降至 $20 · 1 万+ 插件 · Enterprise 默认开启需审权限"
+    },
+    {
+     "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+     "tag": "工程范式",
+     "src": "亚马逊官方 · 12/01",
+     "headline": "Claude 首次跑进客户机房",
+     "ems": [
+      "跑进客户机房"
+     ],
+     "one": "AWS 与 Anthropic 在 re:Invent 宣布：通过 AWS AI Factories 与 Bedrock，客户首次可在自有数据中心运行 Claude，推理全程留在客户安全边界内；客户出电力与空间，AWS 部署运维 Trainium / GPU 全套设施。Nitro v7 提供零操作员访问，AWS 与 Anthropic 均拿不到提示词与输出，也不用于训练。",
+     "hnum": "零操作员访问",
+     "hlab": "Nitro v7 隔离 · Akbank / Forlex / Petrobras 首发 · 托管智能体同步预览"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261201A0299W00",
+     "tag": "工程范式",
+     "src": "腾讯新闻 · 12/01",
+     "headline": "Mistral 开源多模态嵌入 Clipstral",
+     "ems": [
+      "多模态嵌入 Clipstral"
+     ],
+     "one": "Mistral 发布开放权重多模态嵌入模型 Clipstral（12.4 亿参数，Apache 2.0），把图像、视频与多语言文本映射进同一向量空间：一句中文查询可直接检索图片或视频，无需先翻译。37 项基准对比 14 个开放编码器，4B 以内无更小模型在图文视频检索与分类上得分更高；单张 H100/H200 可跑。",
+     "hnum": "1.24B",
+     "hlab": "37 项基准 · 35 种非英语语言与英语持平 · 单卡可自托管"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#7c3aed",
+   "sub": "robotics & embodiment",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://www.nbd.com.cn/articles/2026-12-02/4665886.html",
+     "tag": "具身硬件",
+     "src": "每日经济新闻 · 12/02",
+     "headline": "小米 U1 合成数据引擎破局",
+     "ems": [
+      "U1 合成数据引擎"
+     ],
+     "one": "12/2 小米发布 Xiaomi-Robotics-U1，把「基于机器人状态的多视角场景生成」与「指令驱动的多视角编辑」合进一个模型，支持迁移、替换、添加、移除、移动五类操作，一句指令同时作用于头部与双腕相机。真机实测：仅 1–8 小时示范训练，未见环境成功率从 11.1% 提到 82.2%。",
+     "hnum": "11.1% → 82.2%",
+     "hlab": "1–8 小时示范 · 真机未见环境 · 直指具身数据稀缺"
+    },
+    {
+     "url": "https://www.horizon.auto/news/technology/490",
+     "tag": "具身硬件",
+     "src": "地平线官方 · 12/01",
+     "headline": "生成式机器人小脑 HoloMotion-2",
+     "ems": [
+      "机器人小脑"
+     ],
+     "one": "地平线机器人实验室发布全身控制基座 HoloMotion-2：稀疏先验 + 潜变量路由 MoE 流匹配，再用可微世界模型做闭环物理强化学习。同一套权重既能听 5 点稀疏指令打拳，也能协同大脑开冰箱取水。HumanTracker 零样本成功率 76.78%，关节误差 0.0580 弧度，不到 SONIC 的一半。",
+     "hnum": "6.4 ms",
+     "hlab": "端侧推理延迟 · 8 张 5090 训完 · 5 点稀疏指令驱动 50Hz 全身控制"
+    },
+    {
+     "url": "https://cj.sina.com.cn/articles/view/6552764637/1869340dd01903dsik",
+     "tag": "具身硬件",
+     "src": "新浪财经 · 12/02",
+     "headline": "万元级双臂机器人连融三轮",
+     "ems": [
+      "连融三轮"
+     ],
+     "one": "VLAI Robotics 未来动力完成天使、天使+、天使++三轮融资，奇绩创坛持续追加。主力产品 X1 双臂机器人 1.98 万元起、16 自由度、负载 12kg，一年内累计出货近千台，客户覆盖华为、中国移动、智元等数百家企业。下一步将推出按 Token 计费的 Dexmo API。",
+     "hnum": "¥1.98 万",
+     "hlab": "X1 起售价 · 一年出货近千台 · 物理 AI 按 Token 收费"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261202A077AW00",
+     "tag": "具身硬件",
+     "src": "腾讯新闻 · 12/02",
+     "headline": "三代 Optimus 公开实机验证",
+     "ems": [
+      "公开实机验证"
+     ],
+     "one": "12/1–12/2 加州圣马特奥人形机器人峰会上，特斯拉第三代 Optimus 面向公众实机演示：37 个关节 + 全新灵巧手，周产量已达数百台（约为 Q2 的 10 倍）。12/3 特斯拉股东大会将回答三个关键问题——手部方案、任务是否由模型自主完成、2027 年对外交付时间表。",
+     "hnum": "37 关节",
+     "hlab": "周产翻 10 倍 · 12/3 股东大会 · 12 月至次年 1 月集中验证期"
+    }
+   ]
+  }
+ ],
+ "footer_declared": 23,
+ "updated_at": "2026-12-03T08:49:27+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 0,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02"
+  ],
+  "items": [],
+  "at": "2026-12-03T08:49:27+08:00"
+ }
+}

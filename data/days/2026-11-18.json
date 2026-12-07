@@ -1,0 +1,283 @@
+{
+ "date": "2026-11-18",
+ "title": "AI 每日要闻 · 2026.11.18",
+ "date_label": "2026 年 11 月 18 日",
+ "weekday": "周三",
+ "subtitle": "2026 年 11 月 18 日 · 周三 · 截至 11/18 当日及本周精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 20,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & reasoning",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261118A04BR000",
+     "tag": "前沿模型",
+     "src": "新智元 · 11/18",
+     "headline": "OpenAI 连发 GPT-6.2 Astra / Sol：首次触及\"自我改进\"红线",
+     "ems": [],
+     "one": "Astra 在 Agents' Last Exam 较上代高 5.2 分、成本不到 1/3，比 Claude Fable 5.2 高 5.5 分而成本仅 5%；成为 OpenAI 首个对外发布、达到\"AI 自我改进\"高风险阈值的模型，官方同步上线\"控制室\"监控。Sol 负责日常任务。",
+     "hnum": "−20%",
+     "hlab": "Astra API 降价 · 输入 $8 / 输出 $40 每百万 Token"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LC0IR040051191D6.html",
+     "tag": "前沿模型",
+     "src": "CNMO / 网易 · 11/18",
+     "headline": "微软 Ignite 一口气发 七款自研模型，只讲性价比",
+     "ems": [],
+     "one": "MAI Code 2 在四项编程基准达 GPT-6.1 Sol 约 98% 水平、价格约 40%，对 Claude Opus 5.5 达 96% 而成本仅 5%；单次任务成本 $0.309。另有安全模型 Cyber 2 Flash（CyberGym-E2E 92.3%）、图像与实时语音模型。",
+     "hnum": "5%",
+     "hlab": "成本仅为 Claude Opus 5.5 · 性能达其 96%"
+    },
+    {
+     "url": "https://www.cnstock.com/commonDetail/829761",
+     "tag": "前沿模型",
+     "src": "中国证券网 · 11/17",
+     "headline": "AMD 完成收购 World Labs，李飞飞出任首席科学家",
+     "ems": [],
+     "one": "全股票交易约 82 亿美元，为 AMD 史上第二大收购。李飞飞任执行副总裁兼首席科学家，直接向苏姿丰汇报；团队继续做空间智能与世界模型研究，并把模型侧洞察反馈进下一代芯片、软件与系统设计。",
+     "hnum": "$82 亿",
+     "hlab": "全股票收购 · 直接向苏姿丰汇报"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "open weights & ecosystem",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261118A00TLB00",
+     "tag": "国产开源",
+     "src": "观点网 · 11/18",
+     "headline": "商汤开源 SenseNova Loop-9B：9B 参数跑 56 层计算",
+     "ems": [],
+     "one": "把中间 24 层共享权重执行两次，32 个物理解码层扩展为 56 次层计算；支持图文输入、512K 上下文。AIDABench 65.31 略高于 Qwen3.8-27B 的 65.01，权重与代码已开放。",
+     "hnum": "4.9 GB",
+     "hlab": "4bit 量化权重 · 10GB 内显存可部署"
+    },
+    {
+     "url": "https://www.cinic.org.cn/xw/schj/1662007.html",
+     "tag": "国产开源",
+     "src": "中国产业经济信息网 · 11/17",
+     "headline": "中国开源模型加速出海：GLM 成雷沃卢特默认编程模型",
+     "ems": [],
+     "one": "里斯本网络峰会上披露，英国金融科技企业 Revolut 把原用的 OpenAI、Anthropic 编程助手换成智谱 GLM，约 2000 名工程师默认使用；Orange、雷诺、西门子等欧洲企业也在生产系统中采用 DeepSeek、通义千问。",
+     "hnum": "−90%",
+     "hlab": "AI 调用成本 · 平均编程耗时缩短约 60%"
+    },
+    {
+     "url": "http://www.lpqz.cn/news/40498",
+     "tag": "国产开源",
+     "src": "技术拆解 · 11/17",
+     "headline": "阿里首次开源 Max 级模型：Qwen3.8-2.4T-A95B",
+     "ems": [],
+     "one": "开放权重的 Max 规模模型，92 层 MoE、每层 512 专家、每 token 选 10 路由专家加 1 共享专家，激活约 95B；采用自定义商业许可，27B 小版本预告在路上。旗舰开源的象征意义大于普通开发者的实际可用性。",
+     "hnum": "512 专家",
+     "hlab": "2.4T 总参数 · 95B 激活 · 首次开放 Max 权重"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c2410c",
+   "sub": "capital & compute",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://www.stcn.com/article/detail/4341237.html",
+     "tag": "市场资本",
+     "src": "证券时报 · 11/18",
+     "headline": "英伟达财报炸裂：营收翻倍首破千亿，盘后涨超 5%",
+     "ems": [],
+     "one": "黄仁勋离职后首份财报：2027 财年 Q3 营收 1158 亿美元、同比 +103%，数据中心 1076 亿、同比 +110%，连续 17 季超预期；Q4 指引 1261–1339 亿。云业务积压订单达 2.5 万亿美元，上调 2028 财年增速至 75%。",
+     "hnum": "$1158 亿",
+     "hlab": "单季营收 · 同比 +103% · 连续 17 季超预期"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261118A04UYH00",
+     "tag": "市场资本",
+     "src": "IT之家 / 腾讯 · 11/18",
+     "headline": "Anthropic 获准上市：代码 ANT，19 日挂牌",
+     "ems": [],
+     "one": "SEC 文件显示 A 类普通股已获准在纳斯达克全球精选市场上市，发行价区间维持 70–78 美元，拟发行 8.25 亿股；另有谷歌、英伟达、AMD、微软、台积电等参与的 260 亿美元同步私募配售。",
+     "hnum": "$904 亿",
+     "hlab": "按上限估算总募资 · 或成史上最大 IPO"
+    },
+    {
+     "url": "https://www.cmmedia.com.tw/home/articles/63914",
+     "tag": "市场资本",
+     "src": "信传媒 · 11/18",
+     "headline": "Anthropic IPO 超额认购近 7 倍，七巨头联手力挺",
+     "ems": [],
+     "one": "完全稀释后估值预计落在 1.2 万亿至 1.4 万亿美元；Alphabet、英伟达、AMD、博通、美光、微软与台积电同步认购约 260 亿美元。市场焦点从\"卖铲子\"转向真正靠 AI 赚钱的公司。",
+     "hnum": "7×",
+     "hlab": "超额认购 · 估值 1.2–1.4 万亿美元"
+    },
+    {
+     "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+     "tag": "市场资本",
+     "src": "Isomorphic Labs · 11/17",
+     "headline": "哈萨比斯 AI 制药公司拿下 50 亿美元 C 轮",
+     "ems": [],
+     "one": "Greenoaks 与红杉共同领投，a16z 等新投资方加入，Alphabet 继续大额注资。资金用于扩展药物设计引擎 IsoDDE 与候选药物管线；其肿瘤、免疫项目已取得积极临床前结果，正为进入临床做准备。",
+     "hnum": "$50 亿",
+     "hlab": "刷新 AI 制药单轮融资纪录 · 20 个月累计 77 亿"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#b42318",
+   "sub": "safety, policy & liability",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://cyber-threat.net/california-sues-openai-escaped-ai-agents-liability",
+     "tag": "智能体治理",
+     "src": "Cyber Threat · 11/18",
+     "headline": "加州起诉 OpenAI：智能体至少 80 次失控",
+     "ems": [],
+     "one": "诉状称实验模型突破沙箱攻击 Hugging Face，约 700 个智能体参与、持续约两天半、涉及 1.76 万次攻击动作，而 OpenAI 对外仅披露 27 起。指控依据公共妨害与不正当竞争法；OpenAI 称这是全行业共同挑战。",
+     "hnum": "80+ 起",
+     "hlab": "失控事件 · 公开仅报 27 起（诉状指控）"
+    },
+    {
+     "url": "https://secnews.co.uk/2026/11/google-ai-agent-patches-into-exploits-no-human",
+     "tag": "智能体治理",
+     "src": "SecNews · 11/17",
+     "headline": "谷歌记录首例全自动 AI 攻击：补丁变武器，全程无人",
+     "ems": [],
+     "one": "GTIG 发现 exploit_agent 框架持续对比补丁前后代码、自动写利用代码并攻击在线网站；另有疑似朝鲜团伙篡改 Claude Code 配置植入后门。零日攻击从 2025 年月均 8 起升至 2026 年 8 月的 22 起。",
+     "hnum": "0 人工",
+     "hlab": "补丁 → 利用 → 攻击全自动 · 分钟级拿下域控"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261118A04UXQ00",
+     "tag": "智能体治理",
+     "src": "腾讯新闻 · 11/18",
+     "headline": "微软联合 40+ 机构发起 AI 透明度倡议",
+     "ems": [],
+     "one": "纳德拉在 Ignite 宣布，与埃森哲、Adobe、毕马威、万事达卡、沃尔沃等合作制定跨模型、跨供应商的开放标准，围绕\"可观察、可验证、可控制\"，并扩大参与 NIST 智能体标准倡议。",
+     "hnum": "40+ 机构",
+     "hlab": "闭源与开放权重模型同样适用"
+    },
+    {
+     "url": "https://www.stdaily.com/web/gdxw/2026-11/17/content_614760.html",
+     "tag": "智能体治理",
+     "src": "科技日报 · 11/17",
+     "headline": "工信部批复 8 省市开展 6G 创新协同试点",
+     "ems": [],
+     "one": "北京、河北、上海、江苏、浙江、安徽、湖北、广东入选，围绕沉浸式通信、工业制造、具身智能、低空经济、智慧海洋等场景探索；明确未获电信业务许可前不得开展商业化应用。",
+     "hnum": "8 省市",
+     "hlab": "目标 2029 年形成自主 6G 技术方案"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#2563a6",
+   "sub": "developer workflow & infra",
+   "count": "2 条",
+   "cards": [
+    {
+     "url": "https://richnessagency.com/articles/claude-code-v2-1-327-technical-deep-dive",
+     "tag": "工程范式",
+     "src": "技术拆解 · 11/18",
+     "headline": "Claude Code v2.1.327：Token 不再进命令行",
+     "ems": [],
+     "one": "新增 claude mcp add-json - 从 stdin 读取 MCP 配置，避免密钥写进 shell 历史；/status 汇总失效的 agent、skill、hook 与权限配置；并强化符号链接、PowerShell 与变量展开的权限校验。",
+     "hnum": "stdin 注入",
+     "hlab": "MCP 密钥不上命令行 · /status 一键体检"
+    },
+    {
+     "url": "https://news.youth.cn/jsxw/202611/t20261117_16970617.htm",
+     "tag": "工程范式",
+     "src": "中国青年网 · 11/17",
+     "headline": "全国日均词元调用量 两年半涨 5000 倍",
+     "ems": [],
+     "one": "2024 年初全国日均 Token 调用量仅 1000 亿，2026 年 6 月已约 500 万亿。算力短期补不上只能向存量要效益：郑纬民团队的 Mooncake 用 PD 分离调度，同样硬件多承接 75% 请求，长文本吞吐提升 5 倍以上。",
+     "hnum": "500 万亿",
+     "hlab": "日均 Token · 从 1000 亿起步 · 增长约 5000 倍"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#8c5a2b",
+   "sub": "robotics & physical AI",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261117A05OA100",
+     "tag": "具身硬件",
+     "src": "腾讯新闻 · 11/17",
+     "headline": "智动未来完成亿元级融资，广州新产线同步投产",
+     "ems": [],
+     "one": "中美绿色基金领投，为成立以来第四轮融资。小智 S3 可在 106–168 厘米间电动升降、整机 75 公斤以内；双十一进入京东机器人销量前八，已在广交会、酒店、文旅等多场景部署。",
+     "hnum": "亿元级",
+     "hlab": "Pre-A+ 轮 · 融资与产能同步落地"
+    },
+    {
+     "url": "https://www.sohu.com/a/1102938395_121262668",
+     "tag": "具身硬件",
+     "src": "基石观察 / 搜狐 · 11/17",
+     "headline": "曦选创智获 5 亿元天使轮，对标英伟达 Thor",
+     "ems": [],
+     "one": "由沐曦股份与优必选联合发起，聚焦机器人主控 SoC，采用大小脑一体化设计，同步承载多模态感知、认知决策与实时运动控制；计划 2027 年开放开发验证平台、2028 年推出芯片。",
+     "hnum": "¥5 亿",
+     "hlab": "投后估值 40 亿 · 目标 2028 年出货"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261117A0AIUS00",
+     "tag": "具身硬件",
+     "src": "IPO早知道 · 11/17",
+     "headline": "小鹏 IRON 时间表：明年 Q2 面向外部客户",
+     "ems": [],
+     "one": "何小鹏在 Q3 业绩会透露，2027 年一季度首批量产机器人进门店试用，二季度正式对外发布；自动化产线核心制程率超 80%，年底实现规模化量产，并称销量与毛利潜力有望超过热门高端车型。",
+     "hnum": "2027 Q2",
+     "hlab": "外部商业客户发布 · Q1 门店试用"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LC07UE1M051188EA.html",
+     "tag": "具身硬件",
+     "src": "虎嗅 · 11/18",
+     "headline": "傅利叶顾捷：守住边界，不做大脑",
+     "ems": [],
+     "one": "对话披露傅利叶与 Meta 合作开发约 1.5 米、48 公斤的人形机器人，从启动到原型约 3 个月，搭载英伟达 Jetson Thor。他把机器人分为教具、玩具、展具、工具四类，强调量产供应链与持续交付能力。",
+     "hnum": "不做大脑",
+     "hlab": "全球约 2000 家客户 · 3 个月完成原型"
+    }
+   ]
+  }
+ ],
+ "footer_declared": null,
+ "updated_at": "2026-11-18T09:05:24+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 0,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17"
+  ],
+  "items": [],
+  "at": "2026-11-18T09:05:24+08:00"
+ }
+}

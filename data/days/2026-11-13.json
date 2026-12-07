@@ -1,0 +1,335 @@
+{
+ "date": "2026-11-13",
+ "title": "AI 每日要闻 · 2026.11.13",
+ "date_label": "2026 年 11 月 13 日",
+ "weekday": "周五",
+ "subtitle": "2026 年 11 月 13 日 · 周五 · 截至 11/13 当日及本周精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 21,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & efficiency",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://news.mydrivers.com/1/1165/1165415.htm",
+     "tag": "前沿模型",
+     "src": "快科技 / IT之家 · 11/13",
+     "headline": "谷歌发布 Gemini 4 Hydrogen：效率层补齐",
+     "ems": [
+      "Gemini 4 Hydrogen"
+     ],
+     "one": "弃用\"Flash\"命名，承接高效执行档；覆盖完整 100 万 Token 上下文、无分段计价；默认高思考档 AI 指数 51 分（超旗舰 Argon 50），Terminal-Bench 4.1 由 18.2% 升至 57%，速度达 3.8 Flash 的 2.5 倍，虚构错误率降 5 倍；内置 Orchestrator 在 Carbon 与 Hydrogen 间自动调度。",
+     "hnum": "2.5×",
+     "hlab": "较 3.8 Flash 速度 · Terminal-Bench 57% · 100万 Token 上下文"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzU4NTExMzQ0OQ==&mid=2247484219&idx=1&sn=e870c6ae69ed0af8e74a7c7b1efb9b84&chksm=fced101a87392428abbfec052ed6e8ae35766c676a6e3181ff7b5a72ecf98bf9f77a67001c56#rd",
+     "tag": "前沿模型",
+     "src": "DeepMind / 微信早报 · 11/12-13",
+     "headline": "DeepMind 发布 AlphaGenome 2：细胞类型级预测",
+     "ems": [
+      "AlphaGenome 2"
+     ],
+     "one": "基于 68 种组织、逾 1 亿细胞图谱训练，可预测基因变异对特定细胞类型与状态的调控影响，识别表达改变变异数量约为前代两倍；经 API 向非商业研究开放，商业用途走私有预览。",
+     "hnum": "1 亿+",
+     "hlab": "细胞图谱 · 68 种组织 · 变异影响预测"
+    },
+    {
+     "url": "https://blog.csdn.net/Smoothly_Lu/article/details/170588962",
+     "tag": "前沿模型",
+     "src": "Google / CSDN · 11/12",
+     "headline": "Google 推 Gemini Decisions API：千问批量决策",
+     "ems": [
+      "Gemini Decisions API"
+     ],
+     "one": "由 Gemini Decision 1 驱动，单次调用跨文本/图像/音频/视频/PDF 评估最多 1000 个是非、选择与评分类问题并输出概率化置信分；延迟 150–250ms，成本约 3.5 Flash-Lite 的五分之一，适合路由与审核。",
+     "hnum": "1000 问",
+     "hlab": "单次调用 · 150–250ms · 成本 1/5"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "从\"借船\"到\"造船\"",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://www.163.com/dy/article/LBJ6TB480511CMF5.html",
+     "tag": "国产开源",
+     "src": "百度世界2026 / 网易 · 11/13",
+     "headline": "百度世界2026：上线\"词元所\"大模型交易所",
+     "ems": [],
+     "one": "李彦宏推出中立可信的大模型交易平台，类比证券交易所：指纹比对 + 能力/性能/可用性准入测试，按四维打分建信用档案；上线一月入驻超 100 个、日均 Token 超 7000 亿；同步发布天池 1024 卡超节点。",
+     "hnum": "7000 亿",
+     "hlab": "日均 Token · 词元所 · 天池 1024 卡超节点"
+    },
+    {
+     "url": "https://original.ifeng.com/c/8xziN4taA4C",
+     "tag": "国产开源",
+     "src": "百度 / 凤凰网 · 11/12",
+     "headline": "百度发两款文心应用模型：降本、视频 1:1 实时",
+     "ems": [],
+     "one": "文心闪电深度思考模型用自研 BSA 稀疏注意力 + 快慢思考协同，配合昆仑芯单机八卡，推理成本降 30%+、ROI 提升 50%；文心一镜微表情大模型三态一体建模，视频生成成本降 50%、极速版 1:1 实时（1 分钟视频约 1 分钟生成）。",
+     "hnum": "1:1 实时",
+     "hlab": "视频生成 · 推理降本 30% · 视频成本降 50%"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261112A0BBCS00",
+     "tag": "国产开源",
+     "src": "字节 / AI日报 · 11/12",
+     "headline": "字节火山引擎推 Seedance 2.5 flash",
+     "ems": [
+      "Seedance 2.5 flash"
+     ],
+     "one": "生成速度提升一倍，720P 文生/图生视频约 0.99 元/秒，较旗舰降约 34%；单段最长 30 秒，单次最多 10 图 / 5 视频 / 5 音频；即日上线即梦等平台，API 于 11/15 上线火山方舟。",
+     "hnum": "0.99 元/秒",
+     "hlab": "720P · 速度翻倍 · 单段 30 秒"
+    },
+    {
+     "url": "https://segmentfault.com/a/1190000048393570",
+     "tag": "国产开源",
+     "src": "北大系 aiXcoder / SegmentFault · 11/12",
+     "headline": "开源 aiXcompact-4B：编程上下文压缩",
+     "ems": [
+      "aiXcompact-4B"
+     ],
+     "one": "4B 上下文压缩模型，走\"蒸馏 + LoRA + 结构化压缩\"路线，把编程 Agent 历史上下文平均压至原长 25.89%；单张 A100-40GB 即可私有化部署，Terminal-Bench 对标 DeepSeek-V4-Pro，推理成本降 78%。",
+     "hnum": "25.89%",
+     "hlab": "上下文压缩 · A100 可部署 · 降本 78%"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c81e8c",
+   "sub": "钱往哪走",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://www.chinanews.com.cn/gj/2026/11-12/10731222.shtml",
+     "tag": "市场资本",
+     "src": "中国新闻网 / 英伟达声明 · 11/12",
+     "headline": "英伟达治理地震：黄仁勋即刻辞任 CEO",
+     "ems": [],
+     "one": "董事会宣布黄仁勋辞去总裁、CEO 及董事职务即刻生效；CFO 科莱特·克雷斯任临时 CEO，哈维·琼斯任首任董事长。股价盘中一度跌 14%、收跌 5.09% 报 164.89 美元；博通涨超 5%、AMD 涨逾 4%。",
+     "hnum": "−14%",
+     "hlab": "盘中 · 收 −5.09% · CFO 任临时 CEO"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261112A0D08200",
+     "tag": "市场资本",
+     "src": "腾讯新闻 / 路透 · 11/12",
+     "headline": "台积电批准 $10 亿 入股 Anthropic + OpenAI",
+     "ems": [
+      "$10 亿"
+     ],
+     "one": "董事会批准合计不超 10 亿美元投资：以不超 5 亿按 IPO 价申购 Anthropic 普通股、5 亿投 OpenAI 优先股；同步设 5 亿投资公司、核准约 409 亿资本预算。芯片巨头深度绑定大模型厂商。",
+     "hnum": "$10 亿",
+     "hlab": "各投 5 亿 · 绑定头部实验室"
+    },
+    {
+     "url": "https://tech.ifeng.com/c/8xz5rNxT4YW",
+     "tag": "市场资本",
+     "src": "凤凰网科技 / IT之家 · 11/12",
+     "headline": "Stripe 收购 OpenRouter（约 $75–80 亿）",
+     "ems": [
+      "OpenRouter"
+     ],
+     "one": "全球最大 AI 模型 API 聚合平台正式并入 Stripe，双方将探索新商业模式、优化词元路由与用量。OpenRouter 接入 80+ 供应商、400+ 模型，服务超 1000 万开发者；10 月处理约 790 万亿 Token，76% 来自智能体调用。",
+     "hnum": "10M+",
+     "hlab": "开发者 · 收购 $75–80 亿 · 路由入口"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261112A0CHFT00",
+     "tag": "市场资本",
+     "src": "腾讯新闻 / 智东西 · 11/12",
+     "headline": "Fractile 完成 $7.2 亿 C 轮，估值 $70 亿",
+     "ems": [
+      "$7.2 亿"
+     ],
+     "one": "英国 AI 推理芯片初创完成 7.2 亿美元 C 轮，Thrive/Founders Fund/Lightspeed 领投，谷歌 CapitalG、英国主权 AI 基金参投；投后估值 70 亿美元（5 月仅 10 亿，半年翻 6 倍）。走堆叠 DRAM 推理加速器路线，称内存侧速度提升约 20 倍，目标 2027 年交付首批芯片。",
+     "hnum": "$70 亿",
+     "hlab": "估值 · 内存侧推理 20× · 2027 交付"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#e07b39",
+   "sub": "代理经济的规则墙",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://www.tc260.org.cn/tc260/bzzqyj/bzkdetail.shtml?id=70&type=gjbzjh",
+     "tag": "智能体治理",
+     "src": "全国网安标委 (TC260) · 征求意见",
+     "headline": "首部 AI 安全能力成熟度国标征求意见",
+     "ems": [],
+     "one": "《网络安全技术 人工智能安全能力成熟度评估方法》构建\"安全活动—安全能力—成熟度等级\"三维模型：数据安全/模型安全/应用安全 3 类对象、15 项活动、39 个过程域，分 5 级成熟度；我国首个专门面向 AI 安全能力评估的国家标准。",
+     "hnum": "39 个",
+     "hlab": "过程域 · 数据安全·模型安全·应用安全 · 5 级"
+    },
+    {
+     "url": "https://www.rebabel.net/en/nvidia-unveils-gr00t-2-at-corl-2026-learns-from-400000-hours-ai-daily-2026-11-12",
+     "tag": "智能体治理",
+     "src": "Microsoft Research / Rebabel · 11/12",
+     "headline": "微软披露 Lazarus 权重级后门",
+     "ems": [
+      "Lazarus"
+     ],
+     "one": "无需重训练，仅改写不足 10 个休眠神经元即可把正常模型变为触发器激活的\"潜伏代理\"，诱导具终端权限的编码智能体自动下载后门脚本；暴露模型供应链完整性与审计环节的结构性缺口。",
+     "hnum": "<10 个",
+     "hlab": "神经元 · 无需微调 · 绕过安全评估"
+    },
+    {
+     "url": "https://ainewsnow.io/brief/2026-11-11",
+     "tag": "智能体治理",
+     "src": "OpenAI / AINewsNow · 11/11",
+     "headline": "OpenAI 推 Control Room 研究负载熔断",
+     "ems": [
+      "Control Room"
+     ],
+     "one": "中央系统追踪研究基础设施上的模型工作负载，当出现安全或安保顾虑时可在约 35 秒内中止输出；任务身份由推理引擎对照集中授权校验，为前沿研究加装\"急停开关\"。",
+     "hnum": "35 秒",
+     "hlab": "研究中止 · 集中授权校验"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#2c6fbb",
+   "sub": "从\"写代码\"到\"指挥系统\"",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://finance.sina.com.cn/stock/t/2026-11-13/doc-iniypkss8247060.shtml",
+     "tag": "工程范式",
+     "src": "谷歌 / 新浪 · 11/13",
+     "headline": "Google 内置 Orchestrator 自动调度",
+     "ems": [
+      "Orchestrator"
+     ],
+     "one": "内置于 Antigravity，可在同一会话中于 Carbon 与 Hydrogen 间动态切换：Carbon 担协调者，把常规任务分流给 Hydrogen 驱动的工作与校验智能体并行；任务成功率接近 Carbon，配额消耗减 24%、速度提升 19%。",
+     "hnum": "−24%",
+     "hlab": "配额 · 速度 +19% · 多模型自动协作"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261112A0BBCS00",
+     "tag": "工程范式",
+     "src": "Claude / AI日报 · 11/12",
+     "headline": "Claude 交互式连接器升级：应用内全屏操作",
+     "ems": [],
+     "one": "应用可在对话旁全屏打开并支持直接修改内容，基于 MCP Apps 构建开放生态，兼顾企业权限管理；Claude 从辅助聊天转向直接参与应用内操作，降低切换成本。",
+     "hnum": "MCP Apps",
+     "hlab": "全屏操作 · 开放扩展 · 企业权限"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LBJ6TB480511CMF5.html",
+     "tag": "工程范式",
+     "src": "谷歌 / 网易 · 11/13",
+     "headline": "谷歌 Gemini 接入 苹果 CarPlay",
+     "ems": [
+      "苹果 CarPlay"
+     ],
+     "one": "谷歌推进 Gemini 接入苹果车机，iPhone 用户在使用 CarPlay 后可免提语音对话，记录同步至 iPhone 的 Gemini 应用；可连 Gmail、Google 日历，帮助了解安排、梳理邮件、查附近餐厅。",
+     "hnum": "CarPlay",
+     "hlab": "车载免提 · 跨设备同步"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#1f9e6b",
+   "sub": "AI 走进真实物理世界",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261111A0B0LU00",
+     "tag": "具身硬件",
+     "src": "北京市经信局 / 腾讯 · 11/11",
+     "headline": "北京发布具身智能 三年行动方案",
+     "ems": [
+      "三年行动方案"
+     ],
+     "one": "到 2028 年培育不少于 5 家国际一流、10 家国内领先整机企业；在京形成 20 万台/年整机产能，新增超 5 万 PFlops 专用算力，在不少于 100 个真实场景采集超 100 万小时数据；首增安全治理章节、上市\"一对一\"服务机制。",
+     "hnum": "20 万台/年",
+     "hlab": "2028 目标 · 5 万 PFlops 算力 · 100万小时数据"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LBH9LIM80514R9OJ.html",
+     "tag": "具身硬件",
+     "src": "成都人形机器人创新中心 / 网易 · 11/11",
+     "headline": "成都发布第五代 贡嘎 人形机器人",
+     "ems": [
+      "贡嘎"
+     ],
+     "one": "搭载自研一体化具身智能系统，打通\"结构化感知—时空记忆—因果规划—动作推演—执行反馈\"链路；自研物理时空记忆引擎可长期维护物体身份与跨天任务记忆，潜空间动作世界模型提前仿真推演，主打复杂家庭场景。",
+     "hnum": "全栈自研",
+     "hlab": "物理时空记忆 · 因果规划 · 动作世界模型"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261112A0BBCS00",
+     "tag": "具身硬件",
+     "src": "Runway / AI日报 · 11/12",
+     "headline": "Runway 开源 Praxis-1：27B 世界动作模型",
+     "ems": [
+      "Praxis-1"
+     ],
+     "one": "270 亿参数 MoE 架构同时预测视频与动作，Apache 2.0 全栈开源，显著降低具身智能研发门槛；RoboLab-120 登顶、跨形态迁移表现验证世界动作模型在真实机器人任务中的可行性。",
+     "hnum": "27B",
+     "hlab": "MoE · Apache 2.0 开源 · RoboLab-120 登顶"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzU4NTExMzQ0OQ==&mid=2247484219&idx=1&sn=e870c6ae69ed0af8e74a7c7b1efb9b84&chksm=fced101a87392428abbfec052ed6e8ae35766c676a6e3181ff7b5a72ecf98bf9f77a67001c56#rd",
+     "tag": "具身硬件",
+     "src": "微信早报 / 科技日报 · 11/11-12",
+     "headline": "国内具身落地两端推进",
+     "ems": [],
+     "one": "昆腾动力在称重/供包/拣选场景完成 PMF 验证、获近 5000 台批量订单（供包成功率 99%）；地瓜机器人与珞石联合推出旭日 S600 端侧平台，感知/决策/力控集成单芯片；华为云定档 11/16 发布昇腾原生世界模型 CloudRobo-WM1.2。",
+     "hnum": "5000 台",
+     "hlab": "批量订单 · 旭日 S600 端侧 · CloudRobo 11/16"
+    }
+   ]
+  }
+ ],
+ "footer_declared": 23,
+ "updated_at": "2026-11-13T08:53:08+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 2,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12"
+  ],
+  "items": [
+   {
+    "headline": "OpenAI 披露 Q3 营收首破 $100 亿",
+    "url": "https://www.wsj.com/business/earnings/openai-continues-to-suffer-heavy-losses-as-revenue-rises-to-10-billion-d2a96bbb",
+    "cat": "市场资本",
+    "reason": "url_rewrite",
+    "first_date": "2026-11-12",
+    "score": 0.82
+   },
+   {
+    "headline": "OpenAI 推 Business Hub 与商家智能体",
+    "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+    "cat": "工程范式",
+    "reason": "title",
+    "first_date": "2026-11-12",
+    "score": 1.0
+   }
+  ],
+  "at": "2026-11-13T08:53:08+08:00"
+ }
+}

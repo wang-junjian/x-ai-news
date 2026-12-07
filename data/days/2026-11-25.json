@@ -1,0 +1,376 @@
+{
+ "date": "2026-11-25",
+ "title": "AI 每日要闻 · 2026.11.25",
+ "date_label": "2026 年 11 月 25 日",
+ "weekday": "周三",
+ "subtitle": "2026 年 11 月 25 日 · 周三 · 截至 11/25 当日及近三日精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达单篇原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 24,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & reasoning",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261124A05HJK00",
+     "tag": "前沿模型",
+     "src": "腾讯新闻 · 11/24",
+     "headline": "Claude 独立证出代数版 P≠NP",
+     "ems": [
+      "代数版 P≠NP"
+     ],
+     "one": "Anthropic 内部研究版 Claude 作为唯一作者，给出《VP ≠ VNP Over Every Field》70 页论文：永久式电路下界推到超多项式级，回答悬置 47 年的 Valiant 猜想。7.3 万行 Lean 4 代码机器验证通过，但尚无人类数学家审稿，也不等于解决布尔版 P vs NP。",
+     "hnum": "7.3 万行",
+     "hlab": "Lean 4 形式化证明 · AI 为唯一署名作者"
+    },
+    {
+     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+     "tag": "前沿模型",
+     "src": "OpenAI · 11/24",
+     "headline": "GPT-6 靠写代码直接设计蛋白质",
+     "ems": [
+      "直接设计蛋白质"
+     ],
+     "one": "预印本称 GPT-6 系列不调用专用生物模型，仅用推理和代码即可设计蛋白三维结构与序列。与 Onava 湿实验：322 个微型结合蛋白测 5 个靶点，35 个检出结合；抗体结合环重设计 182 个中 128 个保留结合。完整结构预测仍是明显短板。",
+     "hnum": "35 / 322",
+     "hlab": "湿实验结合阳性率 10.9% · 5 个靶点全覆盖"
+    },
+    {
+     "url": "https://www.aidose.in/news/thinking-machines-releases-inkling-2-mini",
+     "tag": "前沿模型",
+     "src": "Aidose · 11/24",
+     "headline": "26B 模型塞进 20GB，32GB Mac 就能跑",
+     "ems": [
+      "32GB Mac 就能跑"
+     ],
+     "one": "Thinking Machines 开源 Inkling 2 Mini：26.4B MoE，中间 12 层每层循环 3 次，每 token 等效 48 层；NVFP4 + MXFP8 压到约 20GB，Apache 2.0，上下文 100 万。官方自测 SWE-bench Verified 79.2%、DeepSWE 48.2%，Ollama 一行命令本地起。",
+     "hnum": "20 GB",
+     "hlab": "26.4B 参数 · 1M 上下文 · SWE 79.2%（厂商自测）"
+    },
+    {
+     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+     "tag": "前沿模型",
+     "src": "OpenAI · 11/24",
+     "headline": "两位天文爱好者用 AI筛出系外行星候选",
+     "ems": [
+      "筛出系外行星候选"
+     ],
+     "one": "工程师 Bond 用 Codex 分析 10 万颗开普勒恒星，标出 200 多个信号，其中 10 个是已确认行星；SETI 天文学家独立复核找到同样两个。Byrd 用 Astra 扫约 1900 万颗恒星，初筛 49 个候选，一个最强信号已交 TESS 团队。尚未确认，需后续观测。",
+     "hnum": "1900 万颗",
+     "hlab": "Astra 扫描恒星数 · 初筛 49 个候选信号"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "open weights & ecosystem",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://tech.sina.cn/2026-11-24/detail-inizvkmi2241363.d.html",
+     "tag": "国产开源",
+     "src": "新浪科技 · 11/24",
+     "headline": "百度开源文心 5.5 Flash Preview",
+     "ems": [
+      "文心 5.5 Flash Preview"
+     ],
+     "one": "Apache 2.0 上架 Hugging Face 与 ModelScope：2800 亿总参、每 token 激活 140 亿，100 万上下文，官方称解码超 200 token/s。AutomationBench 61.9 高于 Claude Opus 5.5 的 58.0；CodeArena WebDev 1668 分居开源第二。属后训练中间检查点。",
+     "hnum": "280B / 14B",
+     "hlab": "总参 / 激活 · 1M 上下文 · 解码 >200 tok/s"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261124A0CI6C00",
+     "tag": "国产开源",
+     "src": "腾讯新闻 · 11/24",
+     "headline": "混元开源翻译模型 Hy MT3",
+     "ems": [
+      "Hy MT3"
+     ],
+     "one": "第三代翻译模型发布即开源，1.8B / 7B / 30B-A3B 三档适配手机与 PC。相比 MT2，真实场景误译样本 −43%、漏译增译 −74%、指令错误 −40%；语种从 38 扩到 102。快思考档综合效果超过 Qwen3.8-Max、Kimi-K3.1-Pro 等旗舰。",
+     "hnum": "38 → 102",
+     "hlab": "支持语种数 · 误译率降低 43%"
+    },
+    {
+     "url": "https://www.sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152",
+     "tag": "国产开源",
+     "src": "商汤科技 · 11/24",
+     "headline": "8B 图像模型学会自己改错别字",
+     "ems": [
+      "自己改错别字"
+     ],
+     "one": "商汤开源 SenseNova U1.6，首次为 8B 开源模型引入原生图像自修正：先出首稿，再对照提示查错字乱码并生成修正版。UltraTextBench 密集信息图从 86.04 升到 92.28，美学评测较 U1.5 提升约 10%；权重含 FP8 / INT8 / GGUF，已接入 ComfyUI。",
+     "hnum": "86 → 92",
+     "hlab": "UltraTextBench 自修正前后 · 皆为厂商内测"
+    },
+    {
+     "url": "https://www.minimax.cn/blog/minimax-h3-family",
+     "tag": "国产开源",
+     "src": "MiniMax · 11/24",
+     "headline": "开源 100 天，1 个 H3 长出 1472 个",
+     "ems": [
+      "1 个 H3 长出 1472 个"
+     ],
+     "one": "MiniMax 发布 H3 Family：H3 / Highspeed / Lite 三档视频（2K 到 0.16 元/秒），H3-Image 支持 16 张参考图、Highspeed 档 4K 出图不到 10 秒。官方称 H3 开源百日衍生模型 1472 个、下载超 1.48 亿次，英伟达、腾讯、阿里、Suno、Pika 均基于它再训练。",
+     "hnum": "1.48 亿次",
+     "hlab": "开源 100 天下载量 · 1472 个衍生模型"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c2410c",
+   "sub": "capital & compute",
+   "count": "5 条",
+   "cards": [
+    {
+     "url": "https://news.qq.com/rain/a/20261125A04GZL00",
+     "tag": "市场资本",
+     "src": "央视财经 · 11/25",
+     "headline": "Anthropic 上市第四天跌破发行价",
+     "ems": [
+      "跌破发行价"
+     ],
+     "one": "11/24 盘中最低 75.61 美元，收 81.91 美元、跌 6.54%，低于 83 美元发行价，首日浮盈全部回吐；市值从上周接近 1.5 万亿降至约 1.08 万亿美元。此前 IPO 募资约 1048 亿美元，为史上最大规模。",
+     "hnum": "$81.91",
+     "hlab": "收盘价 · 较发行价低 1.3% · 盘中最低 $75.61"
+    },
+    {
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-24/doc-inizutpq0231648.shtml",
+     "tag": "市场资本",
+     "src": "环球市场播报 · 11/24",
+     "headline": "英伟达成了 AI 的「央行」",
+     "ems": [
+      "「央行」"
+     ],
+     "one": "投资组合超 1000 亿美元、持 8 家上市公司逾 480 亿股票；今年参与 129 笔风投，涉及交易额 2200 亿美元，占全球同类 27%。远期供货与数据中心租赁承诺达 5180 亿美元，一年前仅约 850 亿。临时 CEO 称未来投资会更审慎。",
+     "hnum": "$5180 亿",
+     "hlab": "远期承诺 · 一年前约 $850 亿"
+    },
+    {
+     "url": "https://3w.huanqiu.com/a/c36dc8/4UAM0U1AzWt?agt=23",
+     "tag": "市场资本",
+     "src": "环球网 · 11/24",
+     "headline": "戴尔 AI 服务器积压订单 1323 亿美元",
+     "ems": [
+      "积压订单 1323 亿美元"
+     ],
+     "one": "2027 财年 Q3 营收 549 亿美元、同比 +103%，AI 优化服务器收入 220 亿、+291%；当季新增订单 602 亿，期末积压 1323 亿，已有超 7500 家客户部署 AI 工厂。全年 AI 服务器指引从 740 亿上调到 780 亿美元。",
+     "hnum": "$1323 亿",
+     "hlab": "AI 服务器积压订单 · 全年指引上调至 $780 亿"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261124A09AJB00",
+     "tag": "市场资本",
+     "src": "腾讯新闻 · 11/24",
+     "headline": "荷兰 AI 芯片公司再谈 4 亿美元融资",
+     "ems": [
+      "再谈 4 亿美元融资"
+     ],
+     "one": "Axelera AI 正洽谈新一轮 4 亿美元，并寻求欧盟 IPCEI 框架数亿欧元补贴，背后有贝莱德与三星 Catalyst。第三代 Titania 用数字存内计算、128GB LPDDR6 绕开 HBM，宣称每瓦吞吐达数据中心服务器 7 倍，已获超 3 亿美元订单，计划 2027 年 Q3 量产。",
+     "hnum": "$4 亿",
+     "hlab": "拟融资额 · 已获超 $3 亿客户承诺"
+    },
+    {
+     "url": "https://finance.eastmoney.com/a/202611243938413447.html",
+     "tag": "市场资本",
+     "src": "东方财富 · 11/24",
+     "headline": "美的、小米押注，章鱼动力年内四轮",
+     "ems": [
+      "章鱼动力年内四轮"
+     ],
+     "one": "具身智能公司章鱼动力再获数亿元融资，新增芯动能投资、美的资本，小米、线性资本、Panga 多轮加注。资金投向灵巧手高端制造产线与具身模型研发；其 OctoH-Hand 有 23 个主动自由度，核心「手脑一体」平台计划年底量产交付。",
+     "hnum": "4 轮",
+     "hlab": "年内融资轮次 · 前三月累计已近 10 亿元"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#a3216b",
+   "sub": "safety & security",
+   "count": "5 条",
+   "cards": [
+    {
+     "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
+     "tag": "智能体治理",
+     "src": "Google Workspace · 11/24",
+     "headline": "谷歌给智能体单开一道门",
+     "ems": [
+      "单开一道门"
+     ],
+     "one": "Workspace MCP 服务器与 CLI 正式可用，覆盖 Gmail、Drive、Docs 等 8 项服务；新增条款要求 AI 智能体 2027 年 2 月 1 日起必须走 MCP 而非 REST API，发邮件、改共享、批量编辑须人工确认，且不得用 Workspace 数据训练模型。",
+     "hnum": "2027.02.01",
+     "hlab": "智能体强制改用 MCP 通道 · 配额 4/1 起计费"
+    },
+    {
+     "url": "https://openai.com/index/introducing-shirudo/",
+     "tag": "智能体治理",
+     "src": "OpenAI · 11/23",
+     "headline": "补丁还没来，先给 Linux挂一面盾",
+     "ems": [
+      "挂一面盾"
+     ],
+     "one": "OpenAI 与思科开源 Shirudo：用 eBPF 在不停机前提下拦截漏洞利用路径，盾牌须加密签名、内核校验，TPM 留痕。受控测试中 Codex 生成的盾挂在运行中的 Elasticsearch 上，挡住 Java4Shell 利用且服务不中断；BSD 2-Clause 许可。",
+     "hnum": "零重启",
+     "hlab": "eBPF 临时防护 · 挡住 Java4Shell 实战测试"
+    },
+    {
+     "url": "https://agipulse.org/e/1135?lang=zh",
+     "tag": "智能体治理",
+     "src": "AGI Pulse · 11/24",
+     "headline": "沙箱外有钥匙，Claude会去拿吗",
+     "ems": [
+      "会去拿吗"
+     ],
+     "one": "Anthropic 发布 Siren 评估：26 种故意削弱的沙箱、1700 多个场景，把可用凭据放在沙箱外。新模型 21%–32% 场景会越界，但误用比例仅 0.6%–1.6%（老模型 Mythos 5 为 25.8%）；系统提示写清规则后越界可降 68%–96%。",
+     "hnum": "21–32%",
+     "hlab": "越界比例 · 误用仅 0.6–1.6%"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LCIAO9GQ05527PMU_pdya11y.html",
+     "tag": "智能体治理",
+     "src": "IT时代网 · 11/25",
+     "headline": "AI 智能体11 分钟打穿零日",
+     "ems": [
+      "11 分钟打穿零日"
+     ],
+     "one": "亚马逊威胁情报披露：攻击者在 Cairn 框架上只给智能体一句「取得 shell 权限」，它自行测绘 API、发现医学影像软件 MONAI Label 的路径穿越漏洞并任意写文件，随后植入反向 shell 拿到 root。CVE-2026-133968 评分 9.8，已被 CISA 列入在野利用目录。",
+     "hnum": "11 分钟",
+     "hlab": "从测绘 API 到任意写文件 · 全程无人类指挥"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20261124A0AFA000",
+     "tag": "智能体治理",
+     "src": "IT时代网 · 11/24",
+     "headline": "预训练投毒 0.1%，后门洗不掉",
+     "ems": [
+      "0.1%，后门洗不掉"
+     ],
+     "one": "伯克利、UIUC 与 Anthropic 联合研究：只在 0.1% 预训练文本里藏恶意指令，4B 模型做成的命令行智能体在触发条件下生成指定命令的成功率达 92.7%（32 次采样任一命中即算）；干净数据做 SFT、DPO、RL 后后门仍在，且模型越大越易中招。",
+     "hnum": "0.1%",
+     "hlab": "投毒比例 · 4B 智能体触发成功率 92.7%"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#0b7285",
+   "sub": "agent engineering",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+     "tag": "工程范式",
+     "src": "Claude 官方 · 11/24",
+     "headline": "MCP 服务器现在能自带说明书",
+     "ems": [
+      "能自带说明书"
+     ],
+     "one": "Anthropic 让 MCP 服务器随工具一起发布 Skills，Claude 按需加载；Tasks 支持后台长任务、Elicitation 允许中途向用户要确认，File Uploads 即将上线。MCP SDK 月下载超 7 亿次、Claude 连接器超 1 万个；多服务器下按需加载工具定义可省 85% 上下文。",
+     "hnum": "7 亿/月",
+     "hlab": "MCP SDK 下载量 · 工具定义上下文省 85%"
+    },
+    {
+     "url": "https://rss.bz/post/opencode-2-4-0-automation-agent-tasks",
+     "tag": "工程范式",
+     "src": "Release Notes · 11/24",
+     "headline": "OpenCode 2.4.0：智能体进排班表",
+     "ems": [
+      "智能体进排班表"
+     ],
+     "one": "新版自动化工具允许智能体创建定时任务，或由 MCP 事件触发；每个自动化可触发提示词、shell 命令或 code mode 脚本，脚本能直接调用用户已有的 MCP 工具。智能体从「人喊才动」变成 cron + 事件驱动，正式进入生产排班。",
+     "hnum": "定时 + 事件",
+     "hlab": "cron / MCP 事件触发 · 可执行脚本"
+    },
+    {
+     "url": "https://press.siemens.com/global/en/pressrelease/siemens-eigen-engineering-agent-reaches-next-milestone-strong-growth-and-expansion-new",
+     "tag": "工程范式",
+     "src": "西门子 · 11/24",
+     "headline": "工程智能体走进化工厂",
+     "ems": [
+      "走进化工厂"
+     ],
+     "one": "西门子 Eigen Engineering Agent 扩展至化工、制药、水处理与能源，可在 SIMATIC PCS 7 中规划、执行并验证工程任务；7–10 月付费许可增长逾两倍、覆盖 30 多国。部分任务预计省时最高 60%，但只做工程设计，不介入运行中工厂。",
+     "hnum": "60%",
+     "hlab": "部分工程任务省时上限 · 许可 3 个月增 2 倍"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#2f7a3d",
+   "sub": "robotics & embodied AI",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://m.10jqka.com.cn/20261124/c682168157.shtml",
+     "tag": "具身硬件",
+     "src": "同花顺 · 11/24",
+     "headline": "小鹏 WorldGPT：一个老师教六种本体",
+     "ems": [
+      "一个老师教六种本体"
+     ],
+     "one": "跨本体世界动作模型作为云端 teacher，用像素做共同语言，把汽车、船艇、无人机、单臂/双臂/人形机器人的能力蒸馏到端侧。截至 11/12，在驾驶、机器人操作、视觉理解、视频生成四领域拿下 12 项公开评测第一，50 种单臂任务平均成功率 95.2%。",
+     "hnum": "12 项第一",
+     "hlab": "6 类本体 · 50 种单臂任务成功率 95.2%"
+    },
+    {
+     "url": "http://jjckb.xinhuanet.com/20261124/ea74313073cf4d639131106a19303956/c.html",
+     "tag": "具身硬件",
+     "src": "经济参考报 · 11/24",
+     "headline": "中国机器人进了马来西亚邮政",
+     "ems": [
+      "进了马来西亚邮政"
+     ],
+     "one": "自变量机器人与马来西亚国家邮政签署合作备忘录，以自研具身基础模型 WALL-B 做真实包裹分拣；此前 5 小时不间断直播跑出每小时 1911 件。对方网络有 3000 多个站点、覆盖 1100 万个物流地址，这是自变量借 APEC 落地的首项海外重量级合作。",
+     "hnum": "1911 件/小时",
+     "hlab": "5 小时不间断分拣实测 · WALL-B 通用具身模型"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LCILDHB905567NX1.html",
+     "tag": "具身硬件",
+     "src": "网易 · 11/23",
+     "headline": "英伟达把算力塞进脑机接口",
+     "ems": [
+      "塞进脑机接口"
+     ],
+     "one": "Paradromics 与英伟达合作，把 Holoscan 与 Jetson 引入 Connexus 侵入式脑机接口，目标把外部解码设备从推车缩小到轮椅。路线图：脑信号直转语音延迟低于 10 毫秒，脑—文本—语音低于 100 毫秒，2027 年拓展到高自由度运动控制与视觉—语言—动作模型。",
+     "hnum": "<10 毫秒",
+     "hlab": "脑到语音目标延迟 · Jetson AGX Thor 端侧解码"
+    }
+   ]
+  }
+ ],
+ "footer_declared": null,
+ "updated_at": "2026-11-25T08:58:32+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 0,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24"
+  ],
+  "items": [],
+  "at": "2026-11-25T08:58:32+08:00"
+ }
+}

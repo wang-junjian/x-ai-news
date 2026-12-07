@@ -1,0 +1,280 @@
+{
+ "date": "2026-11-15",
+ "title": "AI 每日要闻 · 2026.11.15",
+ "date_label": "2026 年 11 月 15 日",
+ "weekday": "周日",
+ "subtitle": "2026 年 11 月 15 日 · 周日 · 截至 11/15 当日及本周精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 20,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & reasoning",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://geekiki.com/blog/claude-decifra-cadernos-godel-663-teoremas",
+     "tag": "前沿模型",
+     "src": "新智元 / 赫尔辛基大学 · 11/13-15",
+     "headline": "Claude 破译哥德尔千页速记手稿",
+     "ems": [],
+     "one": "赫尔辛基大学冯·普拉托团队把哥德尔 1940 年代 1009 页速记工作簿的转写稿交给 Claude，几天产出 650 页解读，梳理出 663 条定理雏形，经 Coq 形式化验证约 400 条成立、约 50 条为假。",
+     "hnum": "663",
+     "hlab": "候选定理 · ~400 条 Coq 验证通过 · 千页 2 天"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "前沿模型",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "百度 ERNIE Evolve：自动化 AI 研究系统",
+     "ems": [],
+     "one": "百度自动化 AI 研究与推理优化系统 ERNIE Evolve 已用于最新模型研发，把\"设计算法→跑实验→调参\"的科研闭环交给系统自主循环，加速模型迭代。",
+     "hnum": "自动化",
+     "hlab": "已用于最新模型研发 · 研究闭环自驱"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "前沿模型",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "魔芯科技发布基于昇腾的 4D 世界模型 MoWorld2.0",
+     "ems": [],
+     "one": "在昇腾算力上构建可生成时空一致 4D 内容的世界模型，面向具身与仿真场景，国产算力 + 世界模型组合再添新例。",
+     "hnum": "4D",
+     "hlab": "基于昇腾 · 时空一致世界模型"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "从\"借船\"到\"造船\"",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "国产开源",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "蚂蚁灵波开源触觉基础模型 LingBot-Touch",
+     "ems": [],
+     "one": "面向机器人的触觉感知基础模型开源；同日蚂蚁灵光用户突破 2000 万，已接入微信读书、夸克、哈啰打车、麦当劳等。",
+     "hnum": "2000 万",
+     "hlab": "灵光用户 · 触觉基础模型开源"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "国产开源",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "腾讯混元发布模型研发工具 Hyra2.0",
+     "ems": [],
+     "one": "把模型训练、评测、发布的研发流程工具化，降低大模型迭代的工程门槛，延续混元开源生态打法。",
+     "hnum": "Hyra2.0",
+     "hlab": "模型研发工具链 · 开源生态"
+    },
+    {
+     "url": "http://jinri.ai/",
+     "tag": "国产开源",
+     "src": "今日AI早报 / 量子位 · 11/15",
+     "headline": "DeepSeek 开放全家桶应用 API",
+     "ems": [],
+     "one": "开启对应参数即可获得深度思考、搜索、文件输入等能力，OCR、ASR、TTS 等也开放独立接口，统一入口降低多能力调用成本。",
+     "hnum": "全家桶",
+     "hlab": "深度思考/搜索/OCR/ASR/TTS 统一入口"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "国产开源",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "基元律动预览智能体模型 NeoHorse-1.5-Flash",
+     "ems": [],
+     "one": "王云鹤创业团队预览新一代智能体模型，延续\"小参数高密度\"路线，主打端侧与智能体编排场景。",
+     "hnum": "预览",
+     "hlab": "智能体模型 · 端侧编排"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c81e8c",
+   "sub": "钱往哪走",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://finance.sina.cn/tech/2026-11-15/detail-iniyupue9780327.d.html",
+     "tag": "市场资本",
+     "src": "新浪财经 / 瑞财经 · 11/15",
+     "headline": "英伟达震荡：黄仁勋辞任 CEO，超 12 万请愿复职",
+     "ems": [],
+     "one": "11/12 黄仁勋辞去总裁、CEO 及董事职务，马斯克、Tom Lee 等公开声援；请愿超 12 万人（含 6.6 万股东），CFO 克雷斯任临时 CEO。",
+     "hnum": "12 万+",
+     "hlab": "请愿签名 · 马斯克站台 · 治理博弈"
+    },
+    {
+     "url": "https://www.163.com/dy/article/LBP3B5B40552C2FY.html",
+     "tag": "市场资本",
+     "src": "上海证券报 / 网易 · 11/15",
+     "headline": "国产大模型抢滩高价值场景",
+     "ems": [],
+     "one": "OpenRouter 测算 11/2–8 当周中国模型词元调用 116.18 万亿、环比 +16.71%、连续 28 周超美国；Menlo 称美企开源支出 89% 流向中国模型。",
+     "hnum": "116.18 万亿",
+     "hlab": "周调用 token · 连续 28 周超美 · 89% 支出流向"
+    },
+    {
+     "url": "https://www.ithome.com.tw/news/180028",
+     "tag": "市场资本",
+     "src": "iThome / 中国新闻周刊 · 11/15",
+     "headline": "Anthropic 收购一人 AI 制药公司 Mithril",
+     "ems": [],
+     "one": "买下创始人用 Claude 协调 11 家实验室、18 个月推到小鼠试验的\"一人生物科技\"；谷歌 Isomorphic 估值 $400–500 亿、字节 Anew Labs 融资 $2.9 亿，AI 制药成巨头新战场。",
+     "hnum": "一人公司",
+     "hlab": "Claude 协调 11 实验室 · AI 制药热潮"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#e07b39",
+   "sub": "代理经济的规则墙",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://tech.ifeng.com/c/8y3aW763PDt",
+     "tag": "智能体治理",
+     "src": "凤凰网科技 / 中华网 · 11/14-15",
+     "headline": "FAA 全国停飞疑云：AI 空管 SMART 上线三天后",
+     "ems": [],
+     "one": "斥资 8.75 亿美元的 AI 空管系统 SMART 11/10 铺到全部 22 个航路中心，11/13 全美停飞 4 小时 20 分；DHS 调查、厂商撇清、官方归因老旧网络。",
+     "hnum": "$8.75 亿",
+     "hlab": "SMART · 全美停飞 4h20m · DHS 调查"
+    },
+    {
+     "url": "https://agihunt.info/en/daily/latest?utm_source=ai-bar.cn",
+     "tag": "智能体治理",
+     "src": "AGI HUNT 每日 · 11/15",
+     "headline": "xAI Grok 文本水印默认关闭",
+     "ems": [],
+     "one": "Musk 确认 xAI API 文本水印默认关闭，除非法律要求或用户开启；依赖水印识别 AI 文本的服务失去默认信号，溯源更依赖其他手段。",
+     "hnum": "默认关",
+     "hlab": "文本水印 · 溯源信号弱化"
+    },
+    {
+     "url": "http://jinri.ai/",
+     "tag": "智能体治理",
+     "src": "今日AI早报 · 11/15",
+     "headline": "白宫超级智能工作组呼吁放宽问责",
+     "ems": [],
+     "one": "工作组建议放松问责政策、鼓励 AI 企业主动报告网络安全事件，监管思路进一步向\"轻问责、重报告\"倾斜，为前沿模型竞赛松绑。",
+     "hnum": "松绑",
+     "hlab": "轻问责 · 重报告 · 前沿竞赛"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#2c6fbb",
+   "sub": "从\"写代码\"到\"指挥系统\"",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://m.ithome.com/html/1027238.htm",
+     "tag": "工程范式",
+     "src": "IT之家 / 凤凰网 · 11/14",
+     "headline": "Meta Muse 上线代打电话功能",
+     "ems": [],
+     "one": "高级订阅（$19.99/月）用户可让 Muse 用合成语音联系商家、保险公司、车管所或订餐厅；部分商家识别出 AI 后直接挂断，电话网信任重构成新变量。",
+     "hnum": "$19.99/月",
+     "hlab": "订阅制 · 合成语音代办 · 商家挂断"
+    },
+    {
+     "url": "https://agihunt.info/en/daily/latest?utm_source=ai-bar.cn",
+     "tag": "工程范式",
+     "src": "AGI HUNT 每日 · 11/15",
+     "headline": "Claude Code Projects：协调器跨线程派活",
+     "ems": [],
+     "one": "新增 Projects 能力，协调器可在并行线程间分发任务并把结果回报到项目群聊，多智能体从\"线性对话\"走向\"任务图编排\"。",
+     "hnum": "并行线程",
+     "hlab": "协调器派活 · 项目群聊回报"
+    },
+    {
+     "url": "http://jinri.ai/",
+     "tag": "工程范式",
+     "src": "今日AI早报 / 量子位 · 11/15",
+     "headline": "联想\"绿电进 Token 出\"词元工厂",
+     "ems": [],
+     "one": "把算力基础设施与能源成本直接挂钩，\"电→Token\"叙事为智算中心商业模型提供新说法，强调绿电供给与推理产出的闭环。",
+     "hnum": "电→Token",
+     "hlab": "绿电供给 · 词元工厂叙事"
+    },
+    {
+     "url": "http://jinri.ai/",
+     "tag": "工程范式",
+     "src": "今日AI早报 / IT之家 · 11/15",
+     "headline": "国产 EDA 整合落地：新禹思成立",
+     "ems": [],
+     "one": "华大九天联合大湾区基金完成国产数字前端 EDA 专业化整合，新公司\"新禹思\"成立，集中力量突破芯片设计\"卡脖子\"工具链。",
+     "hnum": "新禹思",
+     "hlab": "数字前端 EDA · 国产整合"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#1f9e6b",
+   "sub": "AI 走进真实物理世界",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://www.huanqiu.com/article/4U1LXO6Xcc8",
+     "tag": "具身硬件",
+     "src": "环球网 / 重庆日报 · 11/14",
+     "headline": "Tesla Cybercab 开放个人购买",
+     "ems": [],
+     "one": "无方向盘/踏板、L4 级无人车，税前 $29,990、12 月奥斯汀交付；须绑定 $299/月自动驾驶订阅，中断即无法行驶，中国暂无销售计划。",
+     "hnum": "$29,990",
+     "hlab": "无方向盘 · L4 · 12 月交付"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "具身硬件",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "奔驰与 LiquidAI 合作车端对话模型",
+     "ems": [],
+     "one": "推车端运行的对话模型，国产新 E 级搭载豆包大模型座舱，大模型从云端下沉到座舱本地推理，隐私与延迟双优化。",
+     "hnum": "车端运行",
+     "hlab": "本地推理 · 豆包座舱"
+    },
+    {
+     "url": "https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009",
+     "tag": "具身硬件",
+     "src": "每日AIGC早报 · 11/15",
+     "headline": "北京太空数据中心：国产 25P 算力上天",
+     "ems": [],
+     "one": "国产 25P 算力服务器随航天器成功进入太空，太空数据中心从概念走向在轨验证，为地面算力之外开辟新基础设施路径。",
+     "hnum": "25P",
+     "hlab": "算力服务器 · 在轨验证"
+    }
+   ]
+  }
+ ],
+ "footer_declared": 20,
+ "updated_at": "2026-11-15T10:53:29+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 0,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14"
+  ],
+  "items": [],
+  "at": "2026-11-15T10:53:29+08:00"
+ }
+}

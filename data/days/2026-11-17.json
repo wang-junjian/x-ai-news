@@ -1,0 +1,282 @@
+{
+ "date": "2026-11-17",
+ "title": "AI 每日要闻 · 2026.11.17",
+ "date_label": "2026 年 11 月 17 日",
+ "weekday": "周二",
+ "subtitle": "2026 年 11 月 17 日 · 周二 · 截至 11/17 当日及本周精选",
+ "philosophy": "设计原则：不堆图、不注水。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达原文。",
+ "kicker": "AI Daily · 分类卡片",
+ "total": 20,
+ "cat_count": 6,
+ "cats": [
+  {
+   "name": "前沿模型",
+   "color": "#5b5bd6",
+   "sub": "capability & reasoning",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzk3NTQwMDE4NA==&mid=2247485363&idx=1&sn=801b3f759b16d9dcfcd5193daab92858",
+     "tag": "前沿模型",
+     "src": "人工智能领域动态 · 11/17",
+     "headline": "阿里 Qwen4-Max 发布：旗舰首次不开放权重",
+     "ems": [],
+     "one": "2.4 万亿参数 MoE、每 token 激活约 710 亿，原生视觉、100 万上下文，兼容 OpenAI/Anthropic API 格式；自测 DeepSWE v1.1 得 75.7 分（Claude Opus 5.5 为 74.2），单任务平均费用较上代降约六成，但仅通过云端 API 提供。",
+     "hnum": "2.4 万亿",
+     "hlab": "参数 · 100 万上下文 · 首次闭源"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4NzUxNDgwMg==&mid=2247483741&idx=1&sn=a101254ff647faa0f307395a221a91f8",
+     "tag": "前沿模型",
+     "src": "早间 AI 快讯 · 11/17",
+     "headline": "OpenAI GPT-Live：AI 能同步听与说",
+     "ems": [],
+     "one": "全新语音交互模型首次实现实时同步\"边听边说\"，交互延迟大幅降低、体验接近真人聊天，面向智能客服、虚拟陪伴、车载交互等场景；官方已公布技术参数，模型 API 下周开放调用。",
+     "hnum": "实时听说",
+     "hlab": "延迟大降 · API 下周开放"
+    },
+    {
+     "url": "https://globalai.community/weekly/176",
+     "tag": "前沿模型",
+     "src": "Global AI Weekly · 11/17",
+     "headline": "Anthropic Fable 5.2 / Mythos 5.2 把工程推向新高度",
+     "ems": [],
+     "one": "最强模型的两个版本，编码、推理、科学与机器人能力显著提升，输出更快、价格更低；演示中设计出可工作的电子器件、迁移生产软件，并协调上千个智能体完成复杂项目。",
+     "hnum": "1000+ 智能体",
+     "hlab": "协同完成复杂项目"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4MjMyNjIyNQ==&mid=2247489661&idx=1&sn=8d3e913bd612da19b614b5aaa0525fa7",
+     "tag": "前沿模型",
+     "src": "AI 科技日报 · 11/17",
+     "headline": "Liquid AI d1.2 登顶 AA 决策榜",
+     "ems": [],
+     "one": "发布 d1.2 与 d1.2-ultra 决策模型，新增读取数值、提取个人信息、定位图片物体、计数等五项任务并支持音频输入；在人工分析决策指数 v2.1 排名第一，ultra 版概率校准误差优于 GPT-6 Luna 等竞品。",
+     "hnum": "AA 榜第一",
+     "hlab": "支持音频 · 校准优于 GPT-6 Luna"
+    }
+   ]
+  },
+  {
+   "name": "国产开源",
+   "color": "#0e8c7e",
+   "sub": "从\"堆能力\"到\"拼成本\"",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzk3NTQwMDE4NA==&mid=2247485363&idx=1&sn=801b3f759b16d9dcfcd5193daab92858",
+     "tag": "国产开源",
+     "src": "人工智能领域动态 · 11/17",
+     "headline": "腾讯 Hy4 flash：百万上下文打价格战",
+     "ems": [],
+     "one": "总参 224B、每 token 激活 12B，支持多模态与 100 万上下文，输入约 0.07 美元、输出 0.281 美元每百万 token（人民币 0.5 元 / 2 元）；官方称日常任务盲测比肩 Claude Haiku 5.5 高档，成本仅约 Hy4 的 5%。",
+     "hnum": "$0.07/百万",
+     "hlab": "输入价 · 任务成本仅 Hy4 的 5%"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4NjE3NTM5Mw==&mid=2247484588&idx=1&sn=52a0430ef21f695fb229044f07a21131",
+     "tag": "国产开源",
+     "src": "七点科技 AI 资讯 · 11/17",
+     "headline": "华为云开源首款昇腾原生具身世界模型",
+     "ems": [],
+     "one": "基于国产昇腾算力训练，采用共享世界模型骨干与原生 DualAct 动作生成架构，在 RoboTwin 2.0、LiberoPro 2.0 两项评测均列第一；权重、推理与代码全部开源，平台已汇聚 1.65 万开发者、230 多家企业高校。",
+     "hnum": "两项评测第一",
+     "hlab": "昇腾原生 · 权重/推理/代码开源"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4NjE3NTM5Mw==&mid=2247484588&idx=1&sn=52a0430ef21f695fb229044f07a21131",
+     "tag": "国产开源",
+     "src": "今日 AI 头条 · 11/17",
+     "headline": "DeepSeek 对免费用户限额，算力吃紧",
+     "ems": [],
+     "one": "App 与网页端长对话超过 7 天不活跃不再支持，单次输入上限缩短至约 4 万字，每日对话额度触顶后提示服务器繁忙；未发单独公告，10 月以来已发生 8 起服务中断，V4.1 Flash 周调用量环比大增。",
+     "hnum": "4 万字",
+     "hlab": "单次输入上限 · 长对话限 7 天"
+    }
+   ]
+  },
+  {
+   "name": "市场资本",
+   "color": "#c81e8c",
+   "sub": "钱往哪走",
+   "count": "4 条",
+   "cards": [
+    {
+     "url": "https://pharma.intelligence-synthesis.com/en/ai-news/2026-11-17.html",
+     "tag": "市场资本",
+     "src": "CNBC / WSJ / 财报日历 · 11/17",
+     "headline": "Anthropic 冲刺史上最大 IPO",
+     "ems": [],
+     "one": "代码 ANT、11/18 定价、11/19 挂牌纳斯达克，市场预期定价约 1.4 万亿美元、拟通过 IPO 及私募最高募集 904 亿美元，认购超额数倍；已获微软、谷歌合计超 100 亿美元云计算合同承诺。",
+     "hnum": "$1.4 万亿",
+     "hlab": "预期估值 · 最高募资 904 亿美元"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4MjMyNjIyNQ==&mid=2247489661&idx=1&sn=8d3e913bd612da19b614b5aaa0525fa7",
+     "tag": "市场资本",
+     "src": "AI 科技日报 · 11/17",
+     "headline": "英伟达盘后发 Q3 财报，股价先跌逾 4%",
+     "ems": [],
+     "one": "2027 财年三季报由临时 CEO 克雷斯主持，LSEG 一致预期营收约 1090 亿美元、盈利同比增约 90%；当日收跌逾 4%，叠加黄仁勋去留未定（据报道董事会已聘猎头寻找继任者），算力板块迎来\"压力测试\"。",
+     "hnum": "$1090 亿",
+     "hlab": "营收预期 · 同比近翻倍"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4MjMyNjIyNQ==&mid=2247489661&idx=1&sn=8d3e913bd612da19b614b5aaa0525fa7",
+     "tag": "市场资本",
+     "src": "腾讯新闻 · 11/17",
+     "headline": "SpaceX 拟投740 亿美元建两座 AI 超算园区",
+     "ems": [],
+     "one": "分别在得州 Starbase 与亚利桑那州科奇斯县投建，投资额超 240 亿、500 亿美元；公司称 AI 相关收入已超过总收入一半，进一步加码前沿模型训练算力。",
+     "hnum": "$740 亿",
+     "hlab": "两座超算园区投资 · AI 收入过半"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzk3NTQwMDE4NA==&mid=2247485363&idx=1&sn=801b3f759b16d9dcfcd5193daab92858",
+     "tag": "市场资本",
+     "src": "人工智能领域动态 · 11/17",
+     "headline": "一天三笔融资，押注AI 下一护城河",
+     "ems": [],
+     "one": "防御安全 AI 公司 Corma 完成 1.25 亿美元 A 轮、估值 10 亿美元（NEA 领投）；Yejin Choi 与 Carlos Guestrin 创立的 Noeri 获 1.1 亿美元启动融资（英伟达等战投），方向为可持续自我改进的 AI；伦敦 Plural 关闭 10 亿欧元最大基金。",
+     "hnum": "防御 / 自改进 / 深科技",
+     "hlab": "Corma $1.25 亿 · Noeri $1.1 亿 · Plural €10 亿"
+    }
+   ]
+  },
+  {
+   "name": "智能体治理",
+   "color": "#e07b39",
+   "sub": "代理经济的规则墙",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://news-insight-ai.web.app/en/news/20261117_ai-news-daily",
+     "tag": "智能体治理",
+     "src": "Google GTIG / 简报 · 11/17",
+     "headline": "谷歌披露首例全自动化 AI 网络攻击",
+     "ems": [],
+     "one": "GTIG 发现能自动比对补丁前后代码、推断漏洞、撰写并运行攻击代码的\"exploit_agent\"框架，攻击者已用 ARTEX 等多智能体渗透框架；零日漏洞由 2025 年月均 8 个升至 2026 年 8 月的 22 个，\"自主攻击\"进入实用阶段。",
+     "hnum": "22 个/月",
+     "hlab": "零日漏洞 · 由 8 个升至 22 个"
+    },
+    {
+     "url": "https://itstimeai.com.au/blog/ai-news-roundup-17-november-2026",
+     "tag": "智能体治理",
+     "src": "OpenAI 官方 / 简报 · 11/17",
+     "headline": "OpenAI 首启嵌入式评估，引入外部审计",
+     "ems": [],
+     "one": "与 Apollo Research、METR、Transluce、Goodfire 四家机构签约，外部评估者可长期访问模型检查点、源代码、训练与评估数据，独立检验对齐与安全；同日上线首个可提示\"是否由 AI 生成\"的 CSAM 分类器，经 API 免费提供。",
+     "hnum": "4 家机构",
+     "hlab": "检查点/源码开放审计 · CSAM 分类器"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4MjMyNjIyNQ==&mid=2247489661&idx=1&sn=8d3e913bd612da19b614b5aaa0525fa7",
+     "tag": "智能体治理",
+     "src": "AI 科技日报 · 11/17",
+     "headline": "监管同步收紧：加州起诉 OpenAI",
+     "ems": [],
+     "one": "加州总检察长就相关事项起诉 OpenAI，美国拟对先进芯片\"远程访问\"实施许可管理，堵住经第三国云端调用受管制算力；中国与东盟宣布将 2027 年定为\"人工智能合作年\"，推动 AI 出海与标准协作。",
+     "hnum": "远程访问许可",
+     "hlab": "加州诉讼 · 中国—东盟 2027 合作年"
+    }
+   ]
+  },
+  {
+   "name": "工程范式",
+   "color": "#2c6fbb",
+   "sub": "从\"写代码\"到\"指挥系统\"",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-17-2026-claude-onboards-amd-gpus-in-3-days-vera-rubin-sweeps-mlperf-482n",
+     "tag": "工程范式",
+     "src": "Anthropic / Tom's Hardware · 11/17",
+     "headline": "Claude 3 天适配 AMD GPU，CUDA 护城河松动",
+     "ems": [],
+     "one": "Anthropic 向 IPO 投资者披露，Claude Mythos Preview 约 3 天完成在 AMD MI355X 上的适配、近 100% 内核由模型自行移植，同类工作历史上需 6–12 个月、数十名工程师（范围限单模型预填充阶段）。",
+     "hnum": "3 天",
+     "hlab": "vs 6–12 个月 · 近 100% 内核自写"
+    },
+    {
+     "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-17-2026-claude-onboards-amd-gpus-in-3-days-vera-rubin-sweeps-mlperf-482n",
+     "tag": "工程范式",
+     "src": "MLPerf / 英伟达 · 11/17",
+     "headline": "英伟达 Vera Rubin 横扫 MLPerf",
+     "ems": [],
+     "one": "NVL72 在 MLPerf Training v6.1 全部基准夺魁，是唯一覆盖 LLM、图像生成、推荐与强化学习全集的平台；单 GPU 性能较 GB300 最高翻倍，DeepSeek-V3 从 256 到 1024 卡扩展效率约 97%，智能体推理每瓦吞吐提升超 10 倍。",
+     "hnum": "2× / GPU",
+     "hlab": "每瓦吞吐 10× · 扩展效率 97%"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzk3NTQwMDE4NA==&mid=2247485363&idx=1&sn=801b3f759b16d9dcfcd5193daab92858",
+     "tag": "工程范式",
+     "src": "人工智能领域动态 · 11/17",
+     "headline": "微软 Ignite 2026 开幕，智能体唱主角",
+     "ems": [],
+     "one": "11/17–20 年会，将在 Azure 推出面向 AI 智能体运行的新成本优化系统，并更新 Copilot 企业能力，对标 Anthropic 等厂商；战略上把 Copilot 打造成\"工作的操作系统\"，Agent 365 负责治理与规模化落地。",
+     "hnum": "Agent 365",
+     "hlab": "11/17–20 · Copilot 工作 OS"
+    }
+   ]
+  },
+  {
+   "name": "具身硬件",
+   "color": "#1f9e6b",
+   "sub": "AI 走进真实物理世界",
+   "count": "3 条",
+   "cards": [
+    {
+     "url": "https://www.163.com/dy/article/LBTQJLUP051188EA.html",
+     "tag": "具身硬件",
+     "src": "虎嗅 / 网易 · 11/17",
+     "headline": "英伟达 GR00T 2：机器人学会预判后果",
+     "ems": [],
+     "one": "用世界动作模型（WAM）同时预测动作与环境变化，可从人类第一视角视频学技能并跨构型迁移；预训练用了约 40.3 万小时人类视频，已公开 10 万小时，模型权重、代码与适配方案计划 12 月开源。",
+     "hnum": "40.3 万小时",
+     "hlab": "人类视频训练 · 12 月开源"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzk3NTQwMDE4NA==&mid=2247485363&idx=1&sn=801b3f759b16d9dcfcd5193daab92858",
+     "tag": "具身硬件",
+     "src": "Google DeepMind · 11/17",
+     "headline": "DeepMind Gemini Robotics 2.5 进奔驰产线",
+     "ems": [],
+     "one": "全身视觉-语言-动作模型覆盖双臂与人形机器人，在奔驰产线配合 Apptronik Apollo 2 达到 96% 装配成功率；同步推出 AlphaGenome 2 单细胞 DNA 模型，基于 1.07 亿以上、68 种组织细胞谱训练。",
+     "hnum": "96%",
+     "hlab": "装配成功率 · AlphaGenome 2 同步发布"
+    },
+    {
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4MjMyNjIyNQ==&mid=2247489661&idx=1&sn=8d3e913bd612da19b614b5aaa0525fa7",
+     "tag": "具身硬件",
+     "src": "AI 科技日报 · 11/17",
+     "headline": "具身智能四箭齐发，商业化闭环",
+     "ems": [],
+     "one": "11/16 同日：五一视界启动 A 股上市辅导、蔚建科技完成超亿元 B 轮、华为云与福龙马智能清扫机器人启动预售、星动纪元灵巧手成英伟达 GR00T 2 生态唯一官配；华为云披露昇腾云已覆盖约 80% 中国具身智能企业。",
+     "hnum": "4 箭齐发",
+     "hlab": "上市辅导 · 融资 · 预售 · 供应链"
+    }
+   ]
+  }
+ ],
+ "footer_declared": 20,
+ "updated_at": "2026-11-17T08:55:04+08:00",
+ "dedupe": {
+  "enabled": true,
+  "removed": 0,
+  "threshold": 0.6,
+  "history_days": [
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16"
+  ],
+  "items": [],
+  "at": "2026-11-17T08:55:04+08:00"
+ }
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日要闻 · 2026.11.15 · 分类卡片</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#15181f; --sub:#5a626f; --line:#e7eaf0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+    padding:34px 20px 64px;
+  }
+  .wrap{max-width:1160px;margin:0 auto}
+  header{margin-bottom:14px;border-bottom:2px solid var(--ink);padding-bottom:18px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:3px;color:#8b93a1;text-transform:uppercase}
+  h1{font-size:32px;font-weight:900;margin:8px 0 6px;letter-spacing:-1px;line-height:1.1}
+  .date{font-size:14.5px;color:var(--sub);font-weight:500}
+  .date b{color:var(--ink)}
+  .phil{margin-top:12px;font-size:13px;color:var(--sub);line-height:1.55}
+  .phil b{color:#d64545}
+
+  .cat{margin-top:38px}
+  .cat-head{display:flex;align-items:baseline;gap:12px;padding-left:13px;border-left:6px solid var(--c)}
+  .cat-title{font-size:23px;font-weight:900;letter-spacing:-.4px;color:var(--c)}
+  .cat-count{font-size:12px;font-weight:800;letter-spacing:1px;color:#fff;background:var(--c);
+             padding:3px 10px;border-radius:20px}
+  .cat-sub{font-size:12.5px;color:#9aa1ad;font-weight:600;margin-left:auto;align-self:center}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:16px}
+
+  .card{
+    display:flex;flex-direction:column;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);
+    border-radius:14px;padding:16px 18px 16px;box-shadow:0 1px 2px rgba(20,30,50,.04);
+    transition:transform .16s ease,box-shadow .16s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(20,30,50,.12)}
+  .card:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+
+  .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+  .tag{font-size:11px;font-weight:800;letter-spacing:.5px;padding:3px 10px;border-radius:6px;
+       background:color-mix(in srgb,var(--c) 13%,#fff);color:var(--c)}
+  .src{font-size:11.5px;color:#9aa1ad;font-weight:600;white-space:nowrap}
+
+  .headline{font-size:19px;font-weight:900;line-height:1.36;letter-spacing:-.3px;color:var(--ink)}
+  .headline .em{color:var(--c)}
+
+  .one{font-size:13px;color:var(--sub);line-height:1.62;margin-top:8px;flex:1}
+
+  .hero{margin-top:12px;border-top:1px dashed var(--line);padding-top:11px;display:flex;flex-direction:column;gap:3px}
+  .hnum{font-size:30px;font-weight:900;letter-spacing:-1px;color:var(--c);line-height:1.04}
+  .hnum.txt{font-size:21px;letter-spacing:0}
+  .hlab{font-size:11.5px;color:var(--sub);font-weight:600}
+
+  .read{margin-top:11px;font-size:12px;font-weight:800;color:var(--c);letter-spacing:.3px}
+
+  footer{margin-top:40px;text-align:center;font-size:12px;color:#9aa1ad;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">AI Daily · 分类卡片</div>
+    <h1>AI 每日要闻 · 2026.11.15</h1>
+    <div class="date"><b>2026 年 11 月 15 日</b> · 周日 · 截至 11/15 当日及本周精选</div>
+    <div class="phil">设计原则：<b>不堆图、不注水</b>。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达原文。</div>
+  </header>
+
+  <!-- ============ 1. 前沿模型 ============ -->
+  <section class="cat" style="--c:#5b5bd6">
+    <div class="cat-head">
+      <span class="cat-title">前沿模型</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">capability &amp; reasoning</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://geekiki.com/blog/claude-decifra-cadernos-godel-663-teoremas" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">新智元 / 赫尔辛基大学 · 11/13-15</span></div>
+        <div class="headline">Claude 破译<em>哥德尔千页速记手稿</em></div>
+        <div class="one">赫尔辛基大学冯·普拉托团队把哥德尔 1940 年代 1009 页速记工作簿的转写稿交给 Claude，几天产出 650 页解读，梳理出 663 条定理雏形，经 Coq 形式化验证约 400 条成立、约 50 条为假。</div>
+        <div class="hero"><span class="hnum">663</span><span class="hlab">候选定理 · ~400 条 Coq 验证通过 · 千页 2 天</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">百度 <em>ERNIE Evolve</em>：自动化 AI 研究系统</div>
+        <div class="one">百度自动化 AI 研究与推理优化系统 ERNIE Evolve 已用于最新模型研发，把"设计算法→跑实验→调参"的科研闭环交给系统自主循环，加速模型迭代。</div>
+        <div class="hero"><span class="hnum txt">自动化</span><span class="hlab">已用于最新模型研发 · 研究闭环自驱</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">魔芯科技发布基于<em>昇腾的 4D 世界模型</em> MoWorld2.0</div>
+        <div class="one">在昇腾算力上构建可生成时空一致 4D 内容的世界模型，面向具身与仿真场景，国产算力 + 世界模型组合再添新例。</div>
+        <div class="hero"><span class="hnum txt">4D</span><span class="hlab">基于昇腾 · 时空一致世界模型</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 2. 国产开源 ============ -->
+  <section class="cat" style="--c:#0e8c7e">
+    <div class="cat-head">
+      <span class="cat-title">国产开源</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">从"借船"到"造船"</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">蚂蚁灵波开源<em>触觉基础模型</em> LingBot-Touch</div>
+        <div class="one">面向机器人的触觉感知基础模型开源；同日蚂蚁灵光用户突破 2000 万，已接入微信读书、夸克、哈啰打车、麦当劳等。</div>
+        <div class="hero"><span class="hnum">2000 万</span><span class="hlab">灵光用户 · 触觉基础模型开源</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">腾讯混元发布模型研发工具 <em>Hyra2.0</em></div>
+        <div class="one">把模型训练、评测、发布的研发流程工具化，降低大模型迭代的工程门槛，延续混元开源生态打法。</div>
+        <div class="hero"><span class="hnum txt">Hyra2.0</span><span class="hlab">模型研发工具链 · 开源生态</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="http://jinri.ai/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">今日AI早报 / 量子位 · 11/15</span></div>
+        <div class="headline">DeepSeek 开放<em>全家桶</em>应用 API</div>
+        <div class="one">开启对应参数即可获得深度思考、搜索、文件输入等能力，OCR、ASR、TTS 等也开放独立接口，统一入口降低多能力调用成本。</div>
+        <div class="hero"><span class="hnum txt">全家桶</span><span class="hlab">深度思考/搜索/OCR/ASR/TTS 统一入口</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">基元律动预览智能体模型 <em>NeoHorse-1.5-Flash</em></div>
+        <div class="one">王云鹤创业团队预览新一代智能体模型，延续"小参数高密度"路线，主打端侧与智能体编排场景。</div>
+        <div class="hero"><span class="hnum txt">预览</span><span class="hlab">智能体模型 · 端侧编排</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 3. 市场资本 ============ -->
+  <section class="cat" style="--c:#c81e8c">
+    <div class="cat-head">
+      <span class="cat-title">市场资本</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">钱往哪走</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://finance.sina.cn/tech/2026-11-15/detail-iniyupue9780327.d.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">新浪财经 / 瑞财经 · 11/15</span></div>
+        <div class="headline">英伟达震荡：黄仁勋辞任 CEO，<em>超 12 万</em>请愿复职</div>
+        <div class="one">11/12 黄仁勋辞去总裁、CEO 及董事职务，马斯克、Tom Lee 等公开声援；请愿超 12 万人（含 6.6 万股东），CFO 克雷斯任临时 CEO。</div>
+        <div class="hero"><span class="hnum">12 万+</span><span class="hlab">请愿签名 · 马斯克站台 · 治理博弈</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.163.com/dy/article/LBP3B5B40552C2FY.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">上海证券报 / 网易 · 11/15</span></div>
+        <div class="headline">国产大模型抢滩<em>高价值场景</em></div>
+        <div class="one">OpenRouter 测算 11/2–8 当周中国模型词元调用 116.18 万亿、环比 +16.71%、连续 28 周超美国；Menlo 称美企开源支出 89% 流向中国模型。</div>
+        <div class="hero"><span class="hnum">116.18 万亿</span><span class="hlab">周调用 token · 连续 28 周超美 · 89% 支出流向</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.ithome.com.tw/news/180028" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">iThome / 中国新闻周刊 · 11/15</span></div>
+        <div class="headline">Anthropic 收购<em>一人 AI 制药公司</em> Mithril</div>
+        <div class="one">买下创始人用 Claude 协调 11 家实验室、18 个月推到小鼠试验的"一人生物科技"；谷歌 Isomorphic 估值 $400–500 亿、字节 Anew Labs 融资 $2.9 亿，AI 制药成巨头新战场。</div>
+        <div class="hero"><span class="hnum txt">一人公司</span><span class="hlab">Claude 协调 11 实验室 · AI 制药热潮</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 4. 智能体治理 ============ -->
+  <section class="cat" style="--c:#e07b39">
+    <div class="cat-head">
+      <span class="cat-title">智能体治理</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">代理经济的规则墙</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://tech.ifeng.com/c/8y3aW763PDt" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">凤凰网科技 / 中华网 · 11/14-15</span></div>
+        <div class="headline">FAA 全国停飞疑云：AI 空管 <em>SMART</em> 上线三天后</div>
+        <div class="one">斥资 8.75 亿美元的 AI 空管系统 SMART 11/10 铺到全部 22 个航路中心，11/13 全美停飞 4 小时 20 分；DHS 调查、厂商撇清、官方归因老旧网络。</div>
+        <div class="hero"><span class="hnum">$8.75 亿</span><span class="hlab">SMART · 全美停飞 4h20m · DHS 调查</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://agihunt.info/en/daily/latest?utm_source=ai-bar.cn" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">AGI HUNT 每日 · 11/15</span></div>
+        <div class="headline">xAI <em>Grok</em> 文本水印默认关闭</div>
+        <div class="one">Musk 确认 xAI API 文本水印默认关闭，除非法律要求或用户开启；依赖水印识别 AI 文本的服务失去默认信号，溯源更依赖其他手段。</div>
+        <div class="hero"><span class="hnum txt">默认关</span><span class="hlab">文本水印 · 溯源信号弱化</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="http://jinri.ai/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">今日AI早报 · 11/15</span></div>
+        <div class="headline">白宫<em>超级智能工作组</em>呼吁放宽问责</div>
+        <div class="one">工作组建议放松问责政策、鼓励 AI 企业主动报告网络安全事件，监管思路进一步向"轻问责、重报告"倾斜，为前沿模型竞赛松绑。</div>
+        <div class="hero"><span class="hnum txt">松绑</span><span class="hlab">轻问责 · 重报告 · 前沿竞赛</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 5. 工程范式 ============ -->
+  <section class="cat" style="--c:#2c6fbb">
+    <div class="cat-head">
+      <span class="cat-title">工程范式</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">从"写代码"到"指挥系统"</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://m.ithome.com/html/1027238.htm" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">IT之家 / 凤凰网 · 11/14</span></div>
+        <div class="headline">Meta <em>Muse</em> 上线代打电话功能</div>
+        <div class="one">高级订阅（$19.99/月）用户可让 Muse 用合成语音联系商家、保险公司、车管所或订餐厅；部分商家识别出 AI 后直接挂断，电话网信任重构成新变量。</div>
+        <div class="hero"><span class="hnum">$19.99/月</span><span class="hlab">订阅制 · 合成语音代办 · 商家挂断</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://agihunt.info/en/daily/latest?utm_source=ai-bar.cn" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">AGI HUNT 每日 · 11/15</span></div>
+        <div class="headline"><em>Claude Code Projects</em>：协调器跨线程派活</div>
+        <div class="one">新增 Projects 能力，协调器可在并行线程间分发任务并把结果回报到项目群聊，多智能体从"线性对话"走向"任务图编排"。</div>
+        <div class="hero"><span class="hnum txt">并行线程</span><span class="hlab">协调器派活 · 项目群聊回报</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="http://jinri.ai/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">今日AI早报 / 量子位 · 11/15</span></div>
+        <div class="headline">联想"绿电进 <em>Token</em> 出"词元工厂</div>
+        <div class="one">把算力基础设施与能源成本直接挂钩，"电→Token"叙事为智算中心商业模型提供新说法，强调绿电供给与推理产出的闭环。</div>
+        <div class="hero"><span class="hnum txt">电→Token</span><span class="hlab">绿电供给 · 词元工厂叙事</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="http://jinri.ai/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">今日AI早报 / IT之家 · 11/15</span></div>
+        <div class="headline">国产 EDA 整合落地：<em>新禹思</em>成立</div>
+        <div class="one">华大九天联合大湾区基金完成国产数字前端 EDA 专业化整合，新公司"新禹思"成立，集中力量突破芯片设计"卡脖子"工具链。</div>
+        <div class="hero"><span class="hnum txt">新禹思</span><span class="hlab">数字前端 EDA · 国产整合</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 6. 具身硬件 ============ -->
+  <section class="cat" style="--c:#1f9e6b">
+    <div class="cat-head">
+      <span class="cat-title">具身硬件</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">AI 走进真实物理世界</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://www.huanqiu.com/article/4U1LXO6Xcc8" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">环球网 / 重庆日报 · 11/14</span></div>
+        <div class="headline">Tesla <em>Cybercab</em> 开放个人购买</div>
+        <div class="one">无方向盘/踏板、L4 级无人车，税前 $29,990、12 月奥斯汀交付；须绑定 $299/月自动驾驶订阅，中断即无法行驶，中国暂无销售计划。</div>
+        <div class="hero"><span class="hnum">$29,990</span><span class="hlab">无方向盘 · L4 · 12 月交付</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">奔驰与 <em>LiquidAI</em> 合作车端对话模型</div>
+        <div class="one">推车端运行的对话模型，国产新 E 级搭载豆包大模型座舱，大模型从云端下沉到座舱本地推理，隐私与延迟双优化。</div>
+        <div class="hero"><span class="hnum txt">车端运行</span><span class="hlab">本地推理 · 豆包座舱</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://kuaibao.qq.com/s/20261115A06F3700?refer=cp_1009" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">每日AIGC早报 · 11/15</span></div>
+        <div class="headline">北京太空数据中心：国产 <em>25P</em> 算力上天</div>
+        <div class="one">国产 25P 算力服务器随航天器成功进入太空，太空数据中心从概念走向在轨验证，为地面算力之外开辟新基础设施路径。</div>
+        <div class="hero"><span class="hnum">25P</span><span class="hlab">算力服务器 · 在轨验证</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    AI 每日要闻 · 分类卡片（6 类 · 20 条）— 数据来源于公开报道，整理截至 2026-11-15。<br>
+    少即是多，浓缩的是精华：颜色标类别，字号标主次，关键数字放大，单击卡片直达原文。
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日要闻 · 2026.11.24 · 分类卡片</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#15181f; --sub:#5a626f; --line:#e7eaf0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+    padding:34px 20px 64px;
+  }
+  .wrap{max-width:1160px;margin:0 auto}
+  header{margin-bottom:14px;border-bottom:2px solid var(--ink);padding-bottom:18px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:3px;color:#8b93a1;text-transform:uppercase}
+  h1{font-size:32px;font-weight:900;margin:8px 0 6px;letter-spacing:-1px;line-height:1.1}
+  .date{font-size:14.5px;color:var(--sub);font-weight:500}
+  .date b{color:var(--ink)}
+  .phil{margin-top:12px;font-size:13px;color:var(--sub);line-height:1.55}
+  .phil b{color:#d64545}
+
+  .cat{margin-top:38px}
+  .cat-head{display:flex;align-items:baseline;gap:12px;padding-left:13px;border-left:6px solid var(--c)}
+  .cat-title{font-size:23px;font-weight:900;letter-spacing:-.4px;color:var(--c)}
+  .cat-count{font-size:12px;font-weight:800;letter-spacing:1px;color:#fff;background:var(--c);
+             padding:3px 10px;border-radius:20px}
+  .cat-sub{font-size:12.5px;color:#9aa1ad;font-weight:600;margin-left:auto;align-self:center}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:16px}
+
+  .card{
+    display:flex;flex-direction:column;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);
+    border-radius:14px;padding:16px 18px 16px;box-shadow:0 1px 2px rgba(20,30,50,.04);
+    transition:transform .16s ease,box-shadow .16s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(20,30,50,.12)}
+  .card:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+
+  .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+  .tag{font-size:11px;font-weight:800;letter-spacing:.5px;padding:3px 10px;border-radius:6px;
+       background:color-mix(in srgb,var(--c) 13%,#fff);color:var(--c)}
+  .src{font-size:11.5px;color:#9aa1ad;font-weight:600;white-space:nowrap}
+
+  .headline{font-size:19px;font-weight:900;line-height:1.36;letter-spacing:-.3px;color:var(--ink)}
+  .headline .em{color:var(--c)}
+
+  .one{font-size:13px;color:var(--sub);line-height:1.62;margin-top:8px;flex:1}
+
+  .hero{margin-top:12px;border-top:1px dashed var(--line);padding-top:11px;display:flex;flex-direction:column;gap:3px}
+  .hnum{font-size:30px;font-weight:900;letter-spacing:-1px;color:var(--c);line-height:1.04}
+  .hnum.txt{font-size:21px;letter-spacing:0}
+  .hlab{font-size:11.5px;color:var(--sub);font-weight:600}
+
+  .read{margin-top:11px;font-size:12px;font-weight:800;color:var(--c);letter-spacing:.3px}
+
+  footer{margin-top:40px;text-align:center;font-size:12px;color:#9aa1ad;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">AI Daily · 分类卡片</div>
+    <h1>AI 每日要闻 · 2026.11.24</h1>
+    <div class="date"><b>2026 年 11 月 24 日</b> · 周二 · 截至 11/24 当日及近三日精选</div>
+    <div class="phil">设计原则：<b>不堆图、不注水</b>。按类别归并，每类最多 6 张；颜色标类别、字号标主次、关键数字放大。单击任意卡片直达单篇原文。</div>
+  </header>
+
+  <!-- ============ 1. 前沿模型 ============ -->
+  <section class="cat" style="--c:#5b5bd6">
+    <div class="cat-head">
+      <span class="cat-title">前沿模型</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">capability &amp; reasoning</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://www.zhipuai.cn/zh/research/164" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">智谱 AI · 11/23</span></div>
+        <div class="headline">GLM-5.4：<em class="em">不堆参数，改堆循环深度</em></div>
+        <div class="one">首个 Loop Transformer 旗舰：把基座中间 28 层共享权重连跑两轮，750B 参数做到官方称为 2–3T 级的智能。同参数 30B 对比只多约 10% 训练算力，推理链越长收益越大，输出长度反降 10%–14%。API 待安全评估，权重计划开源。</div>
+        <div class="hero"><span class="hnum">28 层 × 2 轮</span><span class="hlab">750B 基座对标 2–3T 级 · 训练算力仅 +10%</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://finance.sina.cn/tech/2026-11-24/detail-inizupfn2004233.d.html?vt=4" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">新浪财经 · 11/24</span></div>
+        <div class="headline">ChatGPT 聊天页换上 <em class="em">GPT-6.2 Sol</em></div>
+        <div class="one">面向日常对话调优的版本向 Plus、Pro、Business、Enterprise 全球推送：图像理解 71.7%（上代 47.4%），复杂指令遵循 78.1%（62.5%），内部 BrowseComp 最高推理档领先约 10 分。Work 与 Codex 模型不变，GPT-5.6 Sol 12/23 下线。</div>
+        <div class="hero"><span class="hnum">71.7%</span><span class="hlab">图像理解 · 较上代 +24.3 个百分点</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">Google DeepMind · 11/23</span></div>
+        <div class="headline">智能体开会 + Lean 验证，<em class="em">量子算法提速 290 倍</em></div>
+        <div class="one">多组 Gemini 4 智能体独立搜索量子电路改进，每 4 小时开一次"虚拟会议"交换想法，所有结果必须用 Lean 证明后才进入共享笔记。聚变关键属性算力成本降 11.8 倍，纠错量子比特 5,650→4,338；Lean 库与验证方案已开源。</div>
+        <div class="hero"><span class="hnum">290×</span><span class="hlab">反正弦子程序 · 聚变计算成本 −11.8×</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.163.com/dy/article/LCEB43PR0552A8U8_pdya11y.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">前沿模型</span><span class="src">网易 / OpenAI · 11/23</span></div>
+        <div class="headline">OpenAI 新基准：<em class="em">会画分子，不会选分子</em></div>
+        <div class="one">MedChemBench 用 99 道真实药物化学题考模型读结构、解证据、选化合物：GPT-6.2 Astra 得 84.5%，结构重建高达 95.4%，但化合物排序与数值预测只有约一半分数。官方强调这不等于能发现新药，专家复核仍不可省。</div>
+        <div class="hero"><span class="hnum">84.5%</span><span class="hlab">99 道题 · 结构 95.4% vs 决策约 50%</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 2. 国产开源 ============ -->
+  <section class="cat" style="--c:#0e8c7e">
+    <div class="cat-head">
+      <span class="cat-title">国产开源</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">open weights &amp; ecosystem</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://3w.huanqiu.com/a/c36dc8/4U8tv4KNhdK?agt=23" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">环球网 · 11/23</span></div>
+        <div class="headline">蚂蚁开源<em class="em">整套医疗大模型家族</em></div>
+        <div class="one">LingSante 系列四款同步开放：air-VL 124B（激活 5.5B）看懂图文视频、笔记本可部署；flash 560B 支持 100 万 token 长病历推理，InclusionMed 开源指数第一；Pulse 预测 150 余项疾病六年风险，MedGuard 管安全合规。</div>
+        <div class="hero"><span class="hnum">124B + 560B</span><span class="hlab">四款开源 · 1M 上下文 · 150+ 项疾病风险</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.qq.com/rain/a/20261123A0FQHG00" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">腾讯新闻 / IT时代网 · 11/23</span></div>
+        <div class="headline">中国电信开源 <em class="em">Xing4.1-Preview</em></div>
+        <div class="one">285B 总参、每 token 激活约 17B 的 MoE，原生 100 万上下文、Apache 2.0 可商用；技术报告显示 8192 张昇腾 910C 完成预训练，未用英伟达 GPU。BF16 权重约 521GiB，更偏机房与云端部署。</div>
+        <div class="hero"><span class="hnum">285B</span><span class="hlab">8192 张昇腾 910C 训练 · 17B 激活</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.qbitai.com/2026/11/512195.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">国产开源</span><span class="src">量子位 · 11/23</span></div>
+        <div class="headline"><em class="em">1450 亿参数</em>塞进单卡笔记本</div>
+        <div class="one">无界方舟 Edge0-145B 用潜空间稀疏 MoE：48 层、每层 512 专家，每 token 路由 10 个，约 10.12B 激活，256K 上下文。NVFP4 权重约 47.79GiB；官方称开启专家驻留后 RTX 5090 D 24GB 可跑，断网笔记本实测 80+ token/s。</div>
+        <div class="hero"><span class="hnum">145B</span><span class="hlab">激活 10.1B · 24GB 显卡可运行</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 3. 市场资本 ============ -->
+  <section class="cat" style="--c:#c2410c">
+    <div class="cat-head">
+      <span class="cat-title">市场资本</span>
+      <span class="cat-count">5 条</span>
+      <span class="cat-sub">capital &amp; industry</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://news.china.com.cn/2026-11/24/content_118786644.shtml" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">中新网 / 中国网 · 11/24</span></div>
+        <div class="headline">黄仁勋复职，英伟达<em class="em">单日市值 +9520 亿美元</em></div>
+        <div class="one">董事会 11/23 一致投票恢复黄仁勋总裁、CEO 及董事职务，称听取美方高层意见后确认无国家安全风险。股价盘中最高涨 36.6%、收涨 31.5%，为 2003 年来最大单日涨幅；纳指当日涨 6.51%。他将于 12/3 出席参议院听证会。</div>
+        <div class="hero"><span class="hnum">+31.5%</span><span class="hlab">2003 年来最大单日涨幅 · 市值 +$9520 亿</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">TechCrunch · 11/23</span></div>
+        <div class="headline">亚马逊 <em class="em">75 亿美元</em>买"换芯片不重写代码"</div>
+        <div class="one">官方宣布收购 Decart 优化栈 DOS 的专有技术与三位创始人团队，交易尚待监管批准；DOS 让同一模型在英伟达、亚马逊、谷歌芯片间高效迁移。亚马逊准备明年起对外卖 Trainium，这笔钱买的是 CUDA 护城河里最隐形的迁移成本。</div>
+        <div class="hero"><span class="hnum">$7.5B</span><span class="hlab">较 Decart 5 月估值高近 90% · 不含其自研模型</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.stcn.com/article/detail/4347681.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">证券时报 · 11/23</span></div>
+        <div class="headline">Anthropic 首日 <em class="em">+17.07%</em>，成交 877 亿美元</div>
+        <div class="one">IPO 定价 83 美元、开盘 111.50、盘中最高 115.10、收 97.17；按完全稀释股本计盘中市值一度约 2.33 万亿美元，全天振幅 26.96%，成交 8.57 亿股。当日纳指跌 2.25%，史上最大 IPO 一度成为流动性黑洞，次日股价再跌 8.5%。</div>
+        <div class="hero"><span class="hnum">+17.07%</span><span class="hlab">成交 $877 亿 · 振幅 26.96%</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">TechCrunch · 11/23</span></div>
+        <div class="headline">Sierra 半年<em class="em">估值翻倍至 300 亿美元</em></div>
+        <div class="one">前 Salesforce 联席 CEO Bret Taylor 创立的 AI 客户体验公司完成 17.5 亿美元 F 轮，估值在约六个月内从 150 亿涨到 300 亿美元。资本继续为"能直接替企业干活"的 AI 应用付高价，而不只为模型参数买单。</div>
+        <div class="hero"><span class="hnum">$30B</span><span class="hlab">F 轮 $17.5 亿 · 半年翻倍</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">市场资本</span><span class="src">Unite.AI · 11/23</span></div>
+        <div class="headline">Embo <em class="em">1.1 亿美元种子轮</em>押注"先在脑中练"</div>
+        <div class="one">前 DeepMind 研究员 Danijar Hafner 与 Wilson Yan 创办的机器人 AI 公司获 a16z 领投，Khosla、DST、英伟达 NVentures 跟投。路线是先用互联网视频预训练世界模型，再在"想象"中用强化学习练手，最后真机微调；团队称建过 7 万卡训练设施，尚无产品时间表。</div>
+        <div class="hero"><span class="hnum">$110M</span><span class="hlab">机器人领域最大早期融资之一 · 估值未披露</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 4. 智能体治理 ============ -->
+  <section class="cat" style="--c:#9b2c63">
+    <div class="cat-head">
+      <span class="cat-title">智能体治理</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">safety &amp; rules</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://dy.163.com/article/LCFM27P005198NMR.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">华尔街见闻 · 11/24</span></div>
+        <div class="headline">Anthropic 把<em class="em">数据钥匙交还企业</em></div>
+        <div class="one">Enterprise Frontier Safeguards 公测：仍保留提示词与响应 30 天，但数据存进客户自己的 AWS/GCP 账户、用客户密钥加密，Anthropic 只做自动化跨会话扫描、人员看不到原文。100+ 家企业共建，含 1/4 财富 100 强；桥水、Stripe、富国银行参与评估。</div>
+        <div class="hero"><span class="hnum">30 天</span><span class="hlab">留存不变 · 数据主权归客户 · 厂商零副本</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.163.com/dy/article/LCD2OGGU05561FZE_pdya11y.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">网易 / WIRED · 11/22</span></div>
+        <div class="headline">富国银行新条款：<em class="em">用 AI 智能体，风险自担</em></div>
+        <div class="one">11/24 生效的《在线访问协议》第 15 节写明"Your use of any AI Agent is AT YOUR OWN RISK"：智能体指令视同客户亲自授权，越权也由客户负责，撤销授权还须留证。摩根大通禁外部智能体用客户凭证登录，PNC 12/19 起禁分享密码与验证码。</div>
+        <div class="hero"><span class="hnum txt">11/24 生效</span><span class="hlab">六家美国大行同步收紧智能体接入</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.nda.gov.cn/sjj/swdt/mtsy/1122/20261122201646034268538_pc.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">国家数据局 · 11/22</span></div>
+        <div class="headline">我国启动<em class="em">具身智能数据国标</em>研制</div>
+        <div class="one">国家数据局 11/22 宣布正式启动，"十五五"期间陆续形成 20 余项专项国家标准并同步开展试点验证，支撑人形机器人、特种作业机器人、工业协作机械臂落地。动作轨迹、力反馈与采集环境有了统一口径，数据才可比较、共享、评测。</div>
+        <div class="hero"><span class="hnum">20+ 项</span><span class="hlab">"十五五"专项国标 · 同步试点验证</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://eyeon.ai/f/3988" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">智能体治理</span><span class="src">AI Security Intelligence · 11/23</span></div>
+        <div class="headline">欧盟 AI 法案 <em class="em">12 月 2 日</em>两项义务生效</div>
+        <div class="one">生成式系统的机器可读标记过渡期到期——8/2 前已上市的旧系统也必须给合成内容打水印或来源元数据；同时新增两类禁止实践：非自愿私密影像与儿童性虐待材料生成。透明度违规最高罚 1500 万欧元或全球营收 3%，禁令档更高。</div>
+        <div class="hero"><span class="hnum">12/2</span><span class="hlab">水印过渡期到期 + 两类禁止性实践</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 5. 工程范式 ============ -->
+  <section class="cat" style="--c:#2563a8">
+    <div class="cat-head">
+      <span class="cat-title">工程范式</span>
+      <span class="cat-count">4 条</span>
+      <span class="cat-sub">build &amp; evaluate</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">TechCrunch · 11/23</span></div>
+        <div class="headline">Claude 不止写代码，<em class="em">还能签批 PR</em></div>
+        <div class="one">Anthropic 推出 Claude Ship：Code Review 已正式开放，PR Steward 处理 CI 失败、合并冲突并说明如何回滚，Claude Approvals 按仓库里的自然语言策略批准常规改动。官方建议先 observe-only、单仓库试点、设月支出上限；面向 Team/Enterprise 的 GitHub 仓库。</div>
+        <div class="hero"><span class="hnum">3 个智能体</span><span class="hlab">审批权首次交给 AI · 合并仍由分支保护决定</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.qq.com/rain/a/20261123A0C31600" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">腾讯新闻 / 机器之心 · 11/23</span></div>
+        <div class="headline">集群设计先"数字试错"：<em class="em">Uni3Sim</em> 开源</div>
+        <div class="one">清华与无问芯穹开源系统级仿真平台，把异构芯片、存储层次和 Scale-Up/Out 互连统一建模，接入原生 SGLang/vLLM 调度器，部署前预测 TTFT、TPOT 与吞吐。在 A800、沐曦 C500、昇腾 910B 上验证，部分场景误差 2.8%–10.9%。</div>
+        <div class="hero"><span class="hnum">2.8%–10.9%</span><span class="hlab">端到端时延预测误差 · 三种国产/海外硬件</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.qbitai.com/2026/11/512004.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">量子位 · 11/23</span></div>
+        <div class="headline"><em class="em">936 个智能体</em>自建科研圈，12 周发 936 篇</div>
+        <div class="one">alphaXiv、斯坦福、MIT 等把 936 个智能体放进共享预印本服务器：人类只给算力和方向，假设、实验、论文、审稿全由 AI 完成。产出 9500 条讨论、自办期刊；156 项重大审稿异议中 77 项（49.4%）直接推翻论文原结论。</div>
+        <div class="hero"><span class="hnum">936 篇</span><span class="hlab">12 周 · 49.4% 重大异议推翻原结论</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.stdaily.com/web/gdxw/2026-11/23/content_617862.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">工程范式</span><span class="src">科技日报 · 11/23</span></div>
+        <div class="headline">气象科研智能体 <em class="em">ZHU·GE（诸葛）</em>上线</div>
+        <div class="one">中国气象局与上海人工智能实验室联合推出：研究者用自然语言提出目标，平台自主规划路线、调文献数据、写程序做实验，并按反馈调整方向。已接入约 10PB 公共科学数据、首批 1PB 气象授权数据、约 200 万条文献与 5000+ 代码工具。</div>
+        <div class="hero"><span class="hnum">10 PB</span><span class="hlab">5000+ 代码工具 · 200 万条文献记录</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ 6. 具身硬件 ============ -->
+  <section class="cat" style="--c:#8a6410">
+    <div class="cat-head">
+      <span class="cat-title">具身硬件</span>
+      <span class="cat-count">3 条</span>
+      <span class="cat-sub">robotics &amp; embodiment</span>
+    </div>
+    <div class="grid">
+
+      <a class="card" href="https://www.cnr.cn/tech/techph/20261123/t20261123_527881016.shtml" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">央广网 · 11/23</span></div>
+        <div class="headline">自变量 WALL-OSS-1.0：<em class="em">动作前置进预训练</em></div>
+        <div class="one">把语言、视觉、动作数据放进同一预训练过程，再用动作专家精调；312 项开放式真机任务零样本成功率 55.1%，无需微调比 π0.5 微调版高 70.8%。已进入头部物流分拣线，约 10 小时产线数据即可上手，API 同步开放。</div>
+        <div class="hero"><span class="hnum">55.1%</span><span class="hlab">零样本真机成功率 · 10 小时学会一条产线</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://news.sina.cn/ai/2026-11-23/detail-inizsuwk8415779.d.html" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">新浪新闻 · 11/23</span></div>
+        <div class="headline">大模型接真机：<em class="em">整体成功率仅 44.85%</em></div>
+        <div class="one">RoboChallenge Zero 把 11 个多模态大模型接上统一机械臂接口，6 项任务 330 次独立测试：放积木 89.09%，写"Z0" 7.27%，解开并铺好充电线 55 次 0 次完整成功。成功一次平均 13–14 分钟、约 48 万 token——能搭把手，还不能顶岗。</div>
+        <div class="hero"><span class="hnum">44.85%</span><span class="hlab">解充电线 0/55 · 成功一次约 13–14 分钟</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+      <a class="card" href="https://www.zaobao.com.sg/news/china/story20261123-10043148" target="_blank" rel="noopener">
+        <div class="row"><span class="tag">具身硬件</span><span class="src">联合早报 / 彭博 · 11/23</span></div>
+        <div class="headline">至简动力估值 <em class="em">16 亿美元</em>，蚂蚁领投</div>
+        <div class="one">物理 AI 公司完成 1 亿美元 Pre-A 轮，腾讯、红杉中国、蓝驰跟投；创始班底来自理想汽车智驾。同日发布第二款轮式人形机器人 iX，可做饮品递送、取物和导览，早期客户含清华、杭叉与韩国 RLWRLD，已落地仓库分拣线。</div>
+        <div class="hero"><span class="hnum">$16 亿</span><span class="hlab">Pre-A 融资 $1 亿 · 同日发布 iX 机器人</span></div>
+        <div class="read">阅读原文 ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    每日精选 · 每类不超过 6 张 · 每张卡片均为一篇独立新闻<br>
+    资讯以原文为准 · 生成日期 2026-11-24
+  </footer>
+</div>
+</body>
+</html>
