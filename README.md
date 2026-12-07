@@ -5,6 +5,8 @@
 
 [中文](#中文) · [English](#english) · [MIT License](LICENSE)
 
+![AI 每日要闻时间线 / AI Daily Brief timeline](home.webp)
+
 ---
 
 ## 中文
